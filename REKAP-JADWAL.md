@@ -77,28 +77,28 @@ Nama, susunan stamformasi, dan jumlah kereta R datang: REKAP SF KA DAO JAKK.pdf,
 | R 25 | Muria | Dat | 01:01 | 9 K1 NI + 1 M1 + 1 P | 11 |
 | R 127 | Pangandaran | Dat | 01:33 | 1 K1 WIS + 3 K1 SS + 4 K3 SS + 1 M1 + 1 P | 10 |
 | R 71F | Purwojaya | Dat | 02:59 | 8 K1 NI + 1 M1 + 1 P | 10 |
-| R 49 | Gajayana | Dat | 03:47 | 1 K1 LUX 26 + 8 K1 SS(NG) + 1 M1 SS(NG) + 1 P SS(NG) | 11 |
-| R 15 | Argo Dwipangga | Dat | 03:57 | 2 K1 LUX 26 + 7 K1 SS(NG) + 1 M1 SS(NG) + 1 P SS(NG) | 11 |
-| R 19 | Muria | Dat | 04:16 | 9 K1 SS(NG) + 1 M1 SS(NG) + 1 P SS(NG) | 11 |
-| R 3 | Anggrek | Dat | 04:47 | 1 T + 8 K1 SS(NG) + 1 M1 SS(NG) + 1 P SS(NG) | 11 |
+| R 49 | Gajayana | Dat | 03:47 | 1 K1 LUX 26 + 8 K1 + 1 M1 + 1 P | 11 |
+| R 15 | Argo Dwipangga | Dat | 03:57 | 2 K1 LUX 26 + 7 K1 + 1 M1 + 1 P | 11 |
+| R 19 | Muria | Dat | 04:16 | 9 K1 + 1 M1 + 1 P | 11 |
+| R 3 | Anggrek | Dat | 04:47 | 1 T + 8 K1 + 1 M1 + 1 P | 11 |
 | R 41 | Pandalungan | Dat | 05:14 | 8 K1 SS + 1 M1 + 1 P + 1 B/BP | 11 |
 | R 57 | Sembrani | Dat | 06:20 | 2 K1 LUX 26 + 8 K1 SS + 1 M1 + 1 P | 12 |
-| R 125 | Batavia | Dat | 06:39 | 4 K1 SS(NG) + 4 K3 SS(NG) + 1 M1 SS(NG) + 1 P SS(NG) | 10 |
+| R 125 | Batavia | Dat | 06:39 | 4 K1 + 4 K3 + 1 M1 + 1 P | 10 |
 | R 61 | Manahan | Dat | 06:56 | 1 K1 WIS + 8 K1 SS + 1 M1 + 1 P | 11 |
 | R 79F | Gajayana Fak | Dat | 09:35 | 8 K1 (NG) + 1 M1 + 1 P | 10 |
 | R 51 | Brawijaya | Dat | 09:47 | 8 K1 NI + 1 M1 + 1 P | 10 |
-| R 17 | Muria | Dat | 11:23 | 9 K1 SS(NG) + 1 M1 SS(NG) + 1 P SS(NG) | 11 |
-| R 133 | Parahyangan | Dat | 14:08 | 1 K1 LUX 26 + 8 K1 SS(NG) + 1 M1 SS(NG) + 1 P SS(NG) | 11 |
+| R 17 | Muria | Dat | 11:23 | 9 K1 + 1 M1 + 1 P | 11 |
+| R 133 | Parahyangan | Dat | 14:08 | 1 K1 LUX 26 + 8 K1 + 1 M1 + 1 P | 11 |
 | R 75F | Borobudur | Dat | 14:21 | 8 K1 (NG) + 1 M1 + 1 P | 10 |
-| R 29 | Taksaka | Dat | 15:23 | 2 K1 LUX 26 + 8 K1 SS(NG) + 1 M1 SS(NG) + 1 P SS(NG) | 12 |
+| R 29 | Taksaka | Dat | 15:23 | 2 K1 LUX 26 + 8 K1 + 1 M1 + 1 P | 12 |
 | R 137 | Parahyangan | Dat | 15:40 | 8 K1 SS + 1 M1 + 1 P | 10 |
-| R 13 | Argo Lawu | Dat | 15:57 | 2 K1 LUX 26 + 7 K1 SS(NG) + 1 M1 SS(NG) + 1 P SS(NG) | 11 |
+| R 13 | Argo Lawu | Dat | 15:57 | 2 K1 LUX 26 + 7 K1 + 1 M1 + 1 P | 11 |
 | R 55 | Sembrani | Dat | 16:15 | 2 K1 LUX 26 + 8 K1 SS + 1 M1 + 1 P | 12 |
-| R 1 | Anggrek | Dat | 16:40 | 1 T + 8 K1 SS(NG) + 1 M1 SS(NG) + 1 P SS(NG) | 11 |
+| R 1 | Anggrek | Dat | 16:40 | 1 T + 8 K1 + 1 M1 + 1 P | 11 |
 | R 59 | Manahan | Dat | 18:28 | 1 K1 WIS + 8 K1 SS + 1 M1 + 1 P | 11 |
 | R 35 | Argo Anjasmoro | Dat | 19:05 | 8 K1 SS + 1 M1 + 1 P | 10 |
 | R 45 | Pandalungan 2 | Dat | 21:23 | 8 K1 SS + 1 M1 + 1 P | 10 |
-| R 33 | Taksaka | Dat | 22:22 | 2 K1 LUX 26 + 8 K1 SS(NG) + 1 M1 SS(NG) + 1 P SS(NG) | 12 |
+| R 33 | Taksaka | Dat | 22:22 | 2 K1 LUX 26 + 8 K1 + 1 M1 + 1 P | 12 |
 
 LL 108 adalah pengecualian Lok Langsir pada kelompok L Mantan Pulang, pukul 00:25. LL 107 datang pukul 01:22.
 

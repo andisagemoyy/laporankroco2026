@@ -434,32 +434,32 @@ window.JAKK_SCHEDULE = {
   "stamformasiRDatang": {
     "R 1": {
       "namaKA": "Anggrek",
-      "susunan": "1 T + 8 K1 SS(NG) + 1 M1 SS(NG) + 1 P SS(NG)",
+      "susunan": "1 T + 8 K1 + 1 M1 + 1 P",
       "jumlahKereta": 11
     },
     "R 3": {
       "namaKA": "Anggrek",
-      "susunan": "1 T + 8 K1 SS(NG) + 1 M1 SS(NG) + 1 P SS(NG)",
+      "susunan": "1 T + 8 K1 + 1 M1 + 1 P",
       "jumlahKereta": 11
     },
     "R 13": {
       "namaKA": "Argo Lawu",
-      "susunan": "2 K1 LUX 26 + 7 K1 SS(NG) + 1 M1 SS(NG) + 1 P SS(NG)",
+      "susunan": "2 K1 LUX 26 + 7 K1 + 1 M1 + 1 P",
       "jumlahKereta": 11
     },
     "R 15": {
       "namaKA": "Argo Dwipangga",
-      "susunan": "2 K1 LUX 26 + 7 K1 SS(NG) + 1 M1 SS(NG) + 1 P SS(NG)",
+      "susunan": "2 K1 LUX 26 + 7 K1 + 1 M1 + 1 P",
       "jumlahKereta": 11
     },
     "R 17": {
       "namaKA": "Muria",
-      "susunan": "9 K1 SS(NG) + 1 M1 SS(NG) + 1 P SS(NG)",
+      "susunan": "9 K1 + 1 M1 + 1 P",
       "jumlahKereta": 11
     },
     "R 19": {
       "namaKA": "Muria",
-      "susunan": "9 K1 SS(NG) + 1 M1 SS(NG) + 1 P SS(NG)",
+      "susunan": "9 K1 + 1 M1 + 1 P",
       "jumlahKereta": 11
     },
     "R 25": {
@@ -469,12 +469,12 @@ window.JAKK_SCHEDULE = {
     },
     "R 29": {
       "namaKA": "Taksaka",
-      "susunan": "2 K1 LUX 26 + 8 K1 SS(NG) + 1 M1 SS(NG) + 1 P SS(NG)",
+      "susunan": "2 K1 LUX 26 + 8 K1 + 1 M1 + 1 P",
       "jumlahKereta": 12
     },
     "R 33": {
       "namaKA": "Taksaka",
-      "susunan": "2 K1 LUX 26 + 8 K1 SS(NG) + 1 M1 SS(NG) + 1 P SS(NG)",
+      "susunan": "2 K1 LUX 26 + 8 K1 + 1 M1 + 1 P",
       "jumlahKereta": 12
     },
     "R 35": {
@@ -494,7 +494,7 @@ window.JAKK_SCHEDULE = {
     },
     "R 49": {
       "namaKA": "Gajayana",
-      "susunan": "1 K1 LUX 26 + 8 K1 SS(NG) + 1 M1 SS(NG) + 1 P SS(NG)",
+      "susunan": "1 K1 LUX 26 + 8 K1 + 1 M1 + 1 P",
       "jumlahKereta": 11
     },
     "R 51": {
@@ -544,7 +544,7 @@ window.JAKK_SCHEDULE = {
     },
     "R 125": {
       "namaKA": "Batavia",
-      "susunan": "4 K1 SS(NG) + 4 K3 SS(NG) + 1 M1 SS(NG) + 1 P SS(NG)",
+      "susunan": "4 K1 + 4 K3 + 1 M1 + 1 P",
       "jumlahKereta": 10
     },
     "R 127": {
@@ -554,7 +554,7 @@ window.JAKK_SCHEDULE = {
     },
     "R 133": {
       "namaKA": "Parahyangan",
-      "susunan": "1 K1 LUX 26 + 8 K1 SS(NG) + 1 M1 SS(NG) + 1 P SS(NG)",
+      "susunan": "1 K1 LUX 26 + 8 K1 + 1 M1 + 1 P",
       "jumlahKereta": 11
     },
     "R 137": {
