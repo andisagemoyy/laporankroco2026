@@ -245,12 +245,12 @@ const DEFAULT_DATA = [
     "cat": "r",
     "name": "Pandalungan",
     "time": "05:14",
-    "formation": "8 K1 SS + 1 M1 + 1 P + 1 B/BP",
+    "formation": "8 K1 SS + 1 M1 + 1 P + 1 B + 1 K1 Prio",
     "action": "Dat",
     "sourceTime": "05:14",
     "sourceDelta": null,
     "scheduleDayOffset": 0,
-    "carCount": 11
+    "carCount": 12
   },
   {
     "id": "L 64F-1",

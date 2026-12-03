@@ -484,8 +484,8 @@ window.JAKK_SCHEDULE = {
     },
     "R 41": {
       "namaKA": "Pandalungan",
-      "susunan": "8 K1 SS + 1 M1 + 1 P + 1 B/BP",
-      "jumlahKereta": 11
+      "susunan": "8 K1 SS + 1 M1 + 1 P + 1 B + 1 K1 Prio",
+      "jumlahKereta": 12
     },
     "R 45": {
       "namaKA": "Pandalungan 2",

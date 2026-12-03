@@ -81,7 +81,7 @@ Nama, susunan stamformasi, dan jumlah kereta R datang: REKAP SF KA DAO JAKK.pdf,
 | R 15 | Argo Dwipangga | Dat | 03:57 | 2 K1 LUX 26 + 7 K1 + 1 M1 + 1 P | 11 |
 | R 19 | Muria | Dat | 04:16 | 9 K1 + 1 M1 + 1 P | 11 |
 | R 3 | Anggrek | Dat | 04:47 | 1 T + 8 K1 + 1 M1 + 1 P | 11 |
-| R 41 | Pandalungan | Dat | 05:14 | 8 K1 SS + 1 M1 + 1 P + 1 B/BP | 11 |
+| R 41 | Pandalungan | Dat | 05:14 | 8 K1 SS + 1 M1 + 1 P + 1 B + 1 K1 Prio | 12 |
 | R 57 | Sembrani | Dat | 06:20 | 2 K1 LUX 26 + 8 K1 SS + 1 M1 + 1 P | 12 |
 | R 125 | Batavia | Dat | 06:39 | 4 K1 + 4 K3 + 1 M1 + 1 P | 10 |
 | R 61 | Manahan | Dat | 06:56 | 1 K1 WIS + 8 K1 SS + 1 M1 + 1 P | 11 |
