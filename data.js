@@ -219,6 +219,18 @@ const DEFAULT_DATA = [
     "carCount": 11
   },
   {
+    "id": "R 54",
+    "cat": "b",
+    "name": "Brawijaya",
+    "time": "04:56",
+    "formation": "8 K1 NI + 1 M1 + 1 P",
+    "action": "Ber",
+    "sourceTime": "04:56",
+    "sourceDelta": null,
+    "scheduleDayOffset": 0,
+    "carCount": 10
+  },
+  {
     "id": "L 26-1",
     "cat": "d",
     "name": "Muria",
@@ -228,6 +240,18 @@ const DEFAULT_DATA = [
     "sourceTime": "04:59",
     "sourceDelta": null,
     "scheduleDayOffset": 0
+  },
+  {
+    "id": "R 130",
+    "cat": "b",
+    "name": "Papandayan",
+    "time": "05:07",
+    "formation": "1 K1 WIS + 3 K1 SS + 4 K3 SS + 1 M1 + 1 P",
+    "action": "Ber",
+    "sourceTime": "05:07",
+    "sourceDelta": null,
+    "scheduleDayOffset": 0,
+    "carCount": 10
   },
   {
     "id": "L 132-1",
@@ -308,6 +332,30 @@ const DEFAULT_DATA = [
     "scheduleDayOffset": 0
   },
   {
+    "id": "R 26",
+    "cat": "b",
+    "name": "Muria",
+    "time": "05:49",
+    "formation": "9 K1 NI + 1 M1 + 1 P",
+    "action": "Ber",
+    "sourceTime": "05:49",
+    "sourceDelta": null,
+    "scheduleDayOffset": 0,
+    "carCount": 11
+  },
+  {
+    "id": "R 132",
+    "cat": "b",
+    "name": "Parahyangan",
+    "time": "06:05",
+    "formation": "1 K1 LUX 26 + 8 K1 + 1 M1 + 1 P",
+    "action": "Ber",
+    "sourceTime": "06:05",
+    "sourceDelta": null,
+    "scheduleDayOffset": 0,
+    "carCount": 11
+  },
+  {
     "id": "L 138-1",
     "cat": "d",
     "name": "Parahyangan",
@@ -331,6 +379,18 @@ const DEFAULT_DATA = [
     "carCount": 12
   },
   {
+    "id": "R 64F",
+    "cat": "b",
+    "name": "Purwojaya",
+    "time": "06:25",
+    "formation": "8 K1 NI + 1 M1 + 1 P",
+    "action": "Ber",
+    "sourceTime": "06:25",
+    "sourceDelta": null,
+    "scheduleDayOffset": 0,
+    "carCount": 10
+  },
+  {
     "id": "R 125",
     "cat": "r",
     "name": "Batavia",
@@ -341,6 +401,18 @@ const DEFAULT_DATA = [
     "sourceDelta": null,
     "scheduleDayOffset": 0,
     "carCount": 10
+  },
+  {
+    "id": "R 32",
+    "cat": "b",
+    "name": "Taksaka",
+    "time": "06:40",
+    "formation": "2 K1 LUX 26 + 8 K1 + 1 M1 + 1 P",
+    "action": "Ber",
+    "sourceTime": "06:40",
+    "sourceDelta": null,
+    "scheduleDayOffset": 0,
+    "carCount": 12
   },
   {
     "id": "L 16-1",
@@ -376,6 +448,18 @@ const DEFAULT_DATA = [
     "scheduleDayOffset": 0
   },
   {
+    "id": "R 20",
+    "cat": "b",
+    "name": "Muria",
+    "time": "06:53",
+    "formation": "9 K1 + 1 M1 + 1 P",
+    "action": "Ber",
+    "sourceTime": "06:53",
+    "sourceDelta": null,
+    "scheduleDayOffset": 0,
+    "carCount": 11
+  },
+  {
     "id": "R 61",
     "cat": "r",
     "name": "Manahan",
@@ -397,6 +481,18 @@ const DEFAULT_DATA = [
     "sourceTime": "07:04",
     "sourceDelta": null,
     "scheduleDayOffset": 0
+  },
+  {
+    "id": "R 138",
+    "cat": "b",
+    "name": "Parahyangan",
+    "time": "07:05",
+    "formation": "8 K1 SS + 1 M1 + 1 P",
+    "action": "Ber",
+    "sourceTime": "07:05",
+    "sourceDelta": null,
+    "scheduleDayOffset": 0,
+    "carCount": 10
   },
   {
     "id": "L 125-2",
@@ -421,6 +517,18 @@ const DEFAULT_DATA = [
     "scheduleDayOffset": 0
   },
   {
+    "id": "R 2",
+    "cat": "b",
+    "name": "Anggrek",
+    "time": "07:24",
+    "formation": "1 T + 8 K1 + 1 M1 + 1 P",
+    "action": "Ber",
+    "sourceTime": "07:24",
+    "sourceDelta": null,
+    "scheduleDayOffset": 0,
+    "carCount": 11
+  },
+  {
     "id": "L 46-1",
     "cat": "d",
     "name": "Pandalungan 2",
@@ -430,6 +538,18 @@ const DEFAULT_DATA = [
     "sourceTime": "07:45",
     "sourceDelta": null,
     "scheduleDayOffset": 0
+  },
+  {
+    "id": "R 16",
+    "cat": "b",
+    "name": "Argo Dwipangga",
+    "time": "07:53",
+    "formation": "2 K1 LUX 26 + 7 K1 + 1 M1 + 1 P",
+    "action": "Ber",
+    "sourceTime": "07:53",
+    "sourceDelta": null,
+    "scheduleDayOffset": 0,
+    "carCount": 11
   },
   {
     "id": "L 126-1",
@@ -443,6 +563,30 @@ const DEFAULT_DATA = [
     "scheduleDayOffset": 0
   },
   {
+    "id": "R 56",
+    "cat": "b",
+    "name": "Sembrani",
+    "time": "08:21",
+    "formation": "2 K1 LUX 26 + 8 K1 SS + 1 M1 + 1 P",
+    "action": "Ber",
+    "sourceTime": "08:21",
+    "sourceDelta": null,
+    "scheduleDayOffset": 0,
+    "carCount": 12
+  },
+  {
+    "id": "R 46",
+    "cat": "b",
+    "name": "Pandalungan 2",
+    "time": "08:41",
+    "formation": "8 K1 SS + 1 M1 + 1 P",
+    "action": "Ber",
+    "sourceTime": "08:41",
+    "sourceDelta": null,
+    "scheduleDayOffset": 0,
+    "carCount": 10
+  },
+  {
     "id": "L 60-1",
     "cat": "d",
     "name": "Manahan",
@@ -452,6 +596,18 @@ const DEFAULT_DATA = [
     "sourceTime": "09:08",
     "sourceDelta": null,
     "scheduleDayOffset": 0
+  },
+  {
+    "id": "R 126",
+    "cat": "b",
+    "name": "Batavia",
+    "time": "09:12",
+    "formation": "4 K1 + 4 K3 + 1 M1 + 1 P",
+    "action": "Ber",
+    "sourceTime": "09:12",
+    "sourceDelta": null,
+    "scheduleDayOffset": 0,
+    "carCount": 10
   },
   {
     "id": "R 79F",
@@ -498,6 +654,18 @@ const DEFAULT_DATA = [
     "sourceTime": "10:09",
     "sourceDelta": null,
     "scheduleDayOffset": 0
+  },
+  {
+    "id": "R 60",
+    "cat": "b",
+    "name": "Manahan",
+    "time": "10:13",
+    "formation": "1 K1 WIS + 8 K1 SS + 1 M1 + 1 P",
+    "action": "Ber",
+    "sourceTime": "10:13",
+    "sourceDelta": null,
+    "scheduleDayOffset": 0,
+    "carCount": 11
   },
   {
     "id": "R 17",
@@ -649,6 +817,18 @@ const DEFAULT_DATA = [
     "carCount": 11
   },
   {
+    "id": "R 18",
+    "cat": "b",
+    "name": "Muria",
+    "time": "16:07",
+    "formation": "9 K1 + 1 M1 + 1 P",
+    "action": "Ber",
+    "sourceTime": "16:07",
+    "sourceDelta": null,
+    "scheduleDayOffset": 0,
+    "carCount": 11
+  },
+  {
     "id": "L 13-2",
     "cat": "m",
     "name": "Argo Lawu",
@@ -683,6 +863,18 @@ const DEFAULT_DATA = [
     "carCount": 12
   },
   {
+    "id": "R 76F",
+    "cat": "b",
+    "name": "Borobudur",
+    "time": "16:33",
+    "formation": "8 K1 (NG) + 1 M1 + 1 P",
+    "action": "Ber",
+    "sourceTime": "16:33",
+    "sourceDelta": null,
+    "scheduleDayOffset": 0,
+    "carCount": 10
+  },
+  {
     "id": "R 1",
     "cat": "r",
     "name": "Anggrek",
@@ -704,6 +896,18 @@ const DEFAULT_DATA = [
     "sourceTime": "16:43",
     "sourceDelta": null,
     "scheduleDayOffset": 0
+  },
+  {
+    "id": "R 52",
+    "cat": "b",
+    "name": "Brawijaya",
+    "time": "16:47",
+    "formation": "8 K1 NI + 1 M1 + 1 P",
+    "action": "Ber",
+    "sourceTime": "16:47",
+    "sourceDelta": null,
+    "scheduleDayOffset": 0,
+    "carCount": 10
   },
   {
     "id": "L 58-1",
@@ -739,6 +943,18 @@ const DEFAULT_DATA = [
     "scheduleDayOffset": 0
   },
   {
+    "id": "R 58",
+    "cat": "b",
+    "name": "Sembrani",
+    "time": "18:10",
+    "formation": "2 K1 LUX 26 + 8 K1 SS + 1 M1 + 1 P",
+    "action": "Ber",
+    "sourceTime": "18:10",
+    "sourceDelta": null,
+    "scheduleDayOffset": 0,
+    "carCount": 12
+  },
+  {
     "id": "L 4-1",
     "cat": "d",
     "name": "Anggrek",
@@ -757,6 +973,18 @@ const DEFAULT_DATA = [
     "formation": "1 K1 WIS + 8 K1 SS + 1 M1 + 1 P",
     "action": "Dat",
     "sourceTime": "18:28",
+    "sourceDelta": null,
+    "scheduleDayOffset": 0,
+    "carCount": 11
+  },
+  {
+    "id": "R 50",
+    "cat": "b",
+    "name": "Gajayana",
+    "time": "18:47",
+    "formation": "1 K1 LUX 26 + 8 K1 + 1 M1 + 1 P",
+    "action": "Ber",
+    "sourceTime": "18:47",
     "sourceDelta": null,
     "scheduleDayOffset": 0,
     "carCount": 11
@@ -796,6 +1024,18 @@ const DEFAULT_DATA = [
     "carCount": 10
   },
   {
+    "id": "R 4",
+    "cat": "b",
+    "name": "Anggrek",
+    "time": "19:30",
+    "formation": "1 T + 8 K1 + 1 M1 + 1 P",
+    "action": "Ber",
+    "sourceTime": "19:30",
+    "sourceDelta": null,
+    "scheduleDayOffset": 0,
+    "carCount": 11
+  },
+  {
     "id": "L 35-2",
     "cat": "m",
     "name": "Argo Anjasmoro",
@@ -818,6 +1058,18 @@ const DEFAULT_DATA = [
     "scheduleDayOffset": 0
   },
   {
+    "id": "R 14",
+    "cat": "b",
+    "name": "Argo Lawu",
+    "time": "20:08",
+    "formation": "2 K1 LUX 26 + 7 K1 + 1 M1 + 1 P",
+    "action": "Ber",
+    "sourceTime": "20:08",
+    "sourceDelta": null,
+    "scheduleDayOffset": 0,
+    "carCount": 11
+  },
+  {
     "id": "L 34-1",
     "cat": "d",
     "name": "Taksaka",
@@ -827,6 +1079,18 @@ const DEFAULT_DATA = [
     "sourceTime": "20:19",
     "sourceDelta": null,
     "scheduleDayOffset": 0
+  },
+  {
+    "id": "R 42",
+    "cat": "b",
+    "name": "Pandalungan",
+    "time": "20:38",
+    "formation": "8 K1 SS + 1 M1 + 1 P + 1 B + 1 K1 Prio",
+    "action": "Ber",
+    "sourceTime": "20:38",
+    "sourceDelta": null,
+    "scheduleDayOffset": 0,
+    "carCount": 12
   },
   {
     "id": "L 62-1",
@@ -852,6 +1116,18 @@ const DEFAULT_DATA = [
     "carCount": 10
   },
   {
+    "id": "R 34",
+    "cat": "b",
+    "name": "Taksaka",
+    "time": "21:33",
+    "formation": "2 K1 LUX 26 + 8 K1 + 1 M1 + 1 P",
+    "action": "Ber",
+    "sourceTime": "21:33",
+    "sourceDelta": null,
+    "scheduleDayOffset": 0,
+    "carCount": 12
+  },
+  {
     "id": "L 45-2",
     "cat": "m",
     "name": "Pandalungan 2",
@@ -861,6 +1137,18 @@ const DEFAULT_DATA = [
     "sourceTime": "21:46",
     "sourceDelta": null,
     "scheduleDayOffset": 0
+  },
+  {
+    "id": "R 62",
+    "cat": "b",
+    "name": "Manahan",
+    "time": "22:11",
+    "formation": "1 K1 WIS + 8 K1 SS + 1 M1 + 1 P",
+    "action": "Ber",
+    "sourceTime": "22:11",
+    "sourceDelta": null,
+    "scheduleDayOffset": 0,
+    "carCount": 11
   },
   {
     "id": "L 36-1",
@@ -906,5 +1194,29 @@ const DEFAULT_DATA = [
     "sourceTime": "22:45",
     "sourceDelta": null,
     "scheduleDayOffset": 0
+  },
+  {
+    "id": "R 36",
+    "cat": "b",
+    "name": "Argo Anjasmoro",
+    "time": "23:02",
+    "formation": "8 K1 SS + 1 M1 + 1 P",
+    "action": "Ber",
+    "sourceTime": "23:02",
+    "sourceDelta": null,
+    "scheduleDayOffset": 0,
+    "carCount": 10
+  },
+  {
+    "id": "R 80F",
+    "cat": "b",
+    "name": "Gajayana Fak",
+    "time": "23:35",
+    "formation": "8 K1 (NG) + 1 M1 + 1 P",
+    "action": "Ber",
+    "sourceTime": "23:35",
+    "sourceDelta": null,
+    "scheduleDayOffset": 0,
+    "carCount": 10
   }
 ];

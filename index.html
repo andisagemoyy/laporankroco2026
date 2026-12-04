@@ -26,10 +26,10 @@ th{background:#172438;color:#adbed6}td{color:#e4ebf7}.history-item{border-color:
 .dl{display:inline-block;padding:3px 8px;border-radius:5px;font-size:12px;font-weight:650;border:1px solid;white-space:nowrap}.dl.late{color:#ffb4a8;background:#4a1f1b;border-color:#7a3329}.dl.early{color:#a9cfff;background:#17304f;border-color:#2b5687}.dl.ontime{color:#8aebbd;background:#153e33;border-color:#25634f}</style></head><body>
 <main>
 <header><div class="brand"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyOTQuNzQgMTI0LjIyIj48ZGVmcz48c3R5bGU+LmNscy0xe2ZpbGw6IzJkMmE3MDt9LmNscy0ye2ZpbGw6I2VkNmIyMzt9PC9zdHlsZT48L2RlZnM+PHRpdGxlPkxvZ28gS0FJIEJhcnU8L3RpdGxlPjxnIGlkPSJMYXllcl8yIj48ZyBpZD0iTGF5ZXJfMS0yIj48cGF0aCBjbGFzcz0iY2xzLTEiIGQ9Ik05OS41OCwxMjQuMjJoMjguNTZsLTYuNTUtMTAuNzdabTE2LjY3LTE5LjUzTDg2LjU2LDU1LjkxLDE0NC4xMiwwSDk4LjY1YTEzLjY1LDEzLjY1LDAsMCwwLTkuNTQsMy44OEw0OC43OSw0My4yOCw1My4zMywwSDEyLjI3TDAsMTE2LjgxYTYuNzEsNi43MSwwLDAsMCw2LjY4LDcuNDJoMzMuNkw0My4wNyw5OCw1NS40NSw4NmwyMS43OCwzNC40M2E4LjEzLDguMTMsMCwwLDAsNi44NywzLjc4SDk5LjU4bDcuODEtMTUuNTdaIi8+PHBhdGggY2xhc3M9ImNscy0yIiBkPSJNMTQxLDEyNC4yMmw1NS42MS0zMy44MSw3LjA4LDI4LjcxYTYuNzEsNi43MSwwLDAsMCw2LjUyLDUuMTFoMzZMMjMwLjEzLDcwbDYxLjI0LTM3LjI0LjI2LTIuNS0xOTIsOTMuOTVabTgzLjM4LTczLjY1TDIwOS4zNywwSDE3NGExOS41MiwxOS41MiwwLDAsMC0xNy40NSwxMC43N0wxMDYsMTExLjM3LDI5MiwyNi41MmwuMjktMi44NVpNMTY0LjYsNzQuMjQsMTc3LDQ4bDMuMjctNy4yNWEyLjIzLDIuMjMsMCwwLDEsNC4xOS4zOGw1LjY3LDIzWiIvPjxwYXRoIGNsYXNzPSJjbHMtMSIgZD0iTTI2OS41MywwYTE5LjUyLDE5LjUyLDAsMCwwLTE5LjQxLDE3LjQ5bC0yLjUsMjMuODgsNDQuNjktMTcuN0wyOTQuNzQsMFptLTMwLjYsMTI0LjIyaDQzbDkuNDItOTEuNDVMMjQ1LjYsNjAuNjFaIi8+PC9nPjwvZz48L3N2Zz4=" alt="KAI" width="80" height="34"><div><h1>Laporan JAKK</h1><small>Created By Andyking</small></div></div><div class="clock"><span id="clock"></span><small id="clockDate"></small><small id="zone"></small></div></header>
-<nav id="nav"><button data-cat="r" class="active">Rangkaian DAT JAKK</button><button data-cat="d">Lok dinas</button><button data-cat="m">Lok mantan / pulang</button></nav>
+<nav id="nav"><button data-cat="r" class="active">Rangkaian DAT JAKK</button><button data-cat="b">Rangkaian BER JAKK</button><button data-cat="d">Lok dinas</button><button data-cat="m">Lok mantan / pulang</button></nav>
 <section class="workspace"><div class="tabs"><button data-view="live" class="active">Catat</button><button data-view="history">Riwayat / rekap <span id="count">0</span></button><button data-view="rekap2">Rekap V2</button><button data-view="schedule">Jadwal</button></div>
 <div class="toolbar"><input id="search" placeholder="Cari nomor / nama KA atau lok…" aria-label="Cari KA atau lok"><button id="refresh" class="primary">↻ Refresh</button><button id="online" type="button" title="Masukkan PIN agar riwayat & Rekap V2 tersinkron online">🔒 Online</button></div>
-<div class="list-heading"><div><h2 id="heading"></h2><p id="hint"></p></div><label id="allWrap"><input type="checkbox" id="all"> Semua</label><select id="scope" hidden aria-label="Kategori rekap"><option value="all">Semua kategori</option><option value="r">Rangkaian</option><option value="d">Lok dinas</option><option value="m">Lok mantan</option></select></div>
+<div class="list-heading"><div><h2 id="heading"></h2><p id="hint"></p></div><label id="allWrap"><input type="checkbox" id="all"> Semua</label><select id="scope" hidden aria-label="Kategori rekap"><option value="all">Semua kategori</option><option value="r">Rangkaian DAT</option><option value="b">Rangkaian BER</option><option value="d">Lok dinas</option><option value="m">Lok mantan</option></select></div>
 <div id="rekapRange" hidden><label>Dari jam <input type="time" id="r2from"></label><label>Sampai jam <input type="time" id="r2to"></label><button type="button" id="r2reset">Semua jam</button><small id="r2note"></small></div><div id="historyFilter" hidden><label><input type="checkbox" id="oldHistory"> Sertakan riwayat hari sebelumnya</label></div><div id="content"></div></section>
 <details class="backup"><summary>Cadangan data</summary><button id="backup">Unduh cadangan</button><label class="file-button">Pulihkan cadangan<input type="file" id="restore" accept=".json"></label><p>Data tersimpan di browser ini. Cadangan dapat dipulihkan di versi baru.</p></details>
 <footer>Tanggal otomatis mengikuti PC • Jadwal acuan dari contoh laporan, dapat diedit pada menu Jadwal.</footer></main>
@@ -255,6 +255,18 @@ const DEFAULT_DATA = [
     "carCount": 11
   },
   {
+    "id": "R 54",
+    "cat": "b",
+    "name": "Brawijaya",
+    "time": "04:56",
+    "formation": "8 K1 NI + 1 M1 + 1 P",
+    "action": "Ber",
+    "sourceTime": "04:56",
+    "sourceDelta": null,
+    "scheduleDayOffset": 0,
+    "carCount": 10
+  },
+  {
     "id": "L 26-1",
     "cat": "d",
     "name": "Muria",
@@ -264,6 +276,18 @@ const DEFAULT_DATA = [
     "sourceTime": "04:59",
     "sourceDelta": null,
     "scheduleDayOffset": 0
+  },
+  {
+    "id": "R 130",
+    "cat": "b",
+    "name": "Papandayan",
+    "time": "05:07",
+    "formation": "1 K1 WIS + 3 K1 SS + 4 K3 SS + 1 M1 + 1 P",
+    "action": "Ber",
+    "sourceTime": "05:07",
+    "sourceDelta": null,
+    "scheduleDayOffset": 0,
+    "carCount": 10
   },
   {
     "id": "L 132-1",
@@ -344,6 +368,30 @@ const DEFAULT_DATA = [
     "scheduleDayOffset": 0
   },
   {
+    "id": "R 26",
+    "cat": "b",
+    "name": "Muria",
+    "time": "05:49",
+    "formation": "9 K1 NI + 1 M1 + 1 P",
+    "action": "Ber",
+    "sourceTime": "05:49",
+    "sourceDelta": null,
+    "scheduleDayOffset": 0,
+    "carCount": 11
+  },
+  {
+    "id": "R 132",
+    "cat": "b",
+    "name": "Parahyangan",
+    "time": "06:05",
+    "formation": "1 K1 LUX 26 + 8 K1 + 1 M1 + 1 P",
+    "action": "Ber",
+    "sourceTime": "06:05",
+    "sourceDelta": null,
+    "scheduleDayOffset": 0,
+    "carCount": 11
+  },
+  {
     "id": "L 138-1",
     "cat": "d",
     "name": "Parahyangan",
@@ -367,6 +415,18 @@ const DEFAULT_DATA = [
     "carCount": 12
   },
   {
+    "id": "R 64F",
+    "cat": "b",
+    "name": "Purwojaya",
+    "time": "06:25",
+    "formation": "8 K1 NI + 1 M1 + 1 P",
+    "action": "Ber",
+    "sourceTime": "06:25",
+    "sourceDelta": null,
+    "scheduleDayOffset": 0,
+    "carCount": 10
+  },
+  {
     "id": "R 125",
     "cat": "r",
     "name": "Batavia",
@@ -377,6 +437,18 @@ const DEFAULT_DATA = [
     "sourceDelta": null,
     "scheduleDayOffset": 0,
     "carCount": 10
+  },
+  {
+    "id": "R 32",
+    "cat": "b",
+    "name": "Taksaka",
+    "time": "06:40",
+    "formation": "2 K1 LUX 26 + 8 K1 + 1 M1 + 1 P",
+    "action": "Ber",
+    "sourceTime": "06:40",
+    "sourceDelta": null,
+    "scheduleDayOffset": 0,
+    "carCount": 12
   },
   {
     "id": "L 16-1",
@@ -412,6 +484,18 @@ const DEFAULT_DATA = [
     "scheduleDayOffset": 0
   },
   {
+    "id": "R 20",
+    "cat": "b",
+    "name": "Muria",
+    "time": "06:53",
+    "formation": "9 K1 + 1 M1 + 1 P",
+    "action": "Ber",
+    "sourceTime": "06:53",
+    "sourceDelta": null,
+    "scheduleDayOffset": 0,
+    "carCount": 11
+  },
+  {
     "id": "R 61",
     "cat": "r",
     "name": "Manahan",
@@ -433,6 +517,18 @@ const DEFAULT_DATA = [
     "sourceTime": "07:04",
     "sourceDelta": null,
     "scheduleDayOffset": 0
+  },
+  {
+    "id": "R 138",
+    "cat": "b",
+    "name": "Parahyangan",
+    "time": "07:05",
+    "formation": "8 K1 SS + 1 M1 + 1 P",
+    "action": "Ber",
+    "sourceTime": "07:05",
+    "sourceDelta": null,
+    "scheduleDayOffset": 0,
+    "carCount": 10
   },
   {
     "id": "L 125-2",
@@ -457,6 +553,18 @@ const DEFAULT_DATA = [
     "scheduleDayOffset": 0
   },
   {
+    "id": "R 2",
+    "cat": "b",
+    "name": "Anggrek",
+    "time": "07:24",
+    "formation": "1 T + 8 K1 + 1 M1 + 1 P",
+    "action": "Ber",
+    "sourceTime": "07:24",
+    "sourceDelta": null,
+    "scheduleDayOffset": 0,
+    "carCount": 11
+  },
+  {
     "id": "L 46-1",
     "cat": "d",
     "name": "Pandalungan 2",
@@ -466,6 +574,18 @@ const DEFAULT_DATA = [
     "sourceTime": "07:45",
     "sourceDelta": null,
     "scheduleDayOffset": 0
+  },
+  {
+    "id": "R 16",
+    "cat": "b",
+    "name": "Argo Dwipangga",
+    "time": "07:53",
+    "formation": "2 K1 LUX 26 + 7 K1 + 1 M1 + 1 P",
+    "action": "Ber",
+    "sourceTime": "07:53",
+    "sourceDelta": null,
+    "scheduleDayOffset": 0,
+    "carCount": 11
   },
   {
     "id": "L 126-1",
@@ -479,6 +599,30 @@ const DEFAULT_DATA = [
     "scheduleDayOffset": 0
   },
   {
+    "id": "R 56",
+    "cat": "b",
+    "name": "Sembrani",
+    "time": "08:21",
+    "formation": "2 K1 LUX 26 + 8 K1 SS + 1 M1 + 1 P",
+    "action": "Ber",
+    "sourceTime": "08:21",
+    "sourceDelta": null,
+    "scheduleDayOffset": 0,
+    "carCount": 12
+  },
+  {
+    "id": "R 46",
+    "cat": "b",
+    "name": "Pandalungan 2",
+    "time": "08:41",
+    "formation": "8 K1 SS + 1 M1 + 1 P",
+    "action": "Ber",
+    "sourceTime": "08:41",
+    "sourceDelta": null,
+    "scheduleDayOffset": 0,
+    "carCount": 10
+  },
+  {
     "id": "L 60-1",
     "cat": "d",
     "name": "Manahan",
@@ -488,6 +632,18 @@ const DEFAULT_DATA = [
     "sourceTime": "09:08",
     "sourceDelta": null,
     "scheduleDayOffset": 0
+  },
+  {
+    "id": "R 126",
+    "cat": "b",
+    "name": "Batavia",
+    "time": "09:12",
+    "formation": "4 K1 + 4 K3 + 1 M1 + 1 P",
+    "action": "Ber",
+    "sourceTime": "09:12",
+    "sourceDelta": null,
+    "scheduleDayOffset": 0,
+    "carCount": 10
   },
   {
     "id": "R 79F",
@@ -534,6 +690,18 @@ const DEFAULT_DATA = [
     "sourceTime": "10:09",
     "sourceDelta": null,
     "scheduleDayOffset": 0
+  },
+  {
+    "id": "R 60",
+    "cat": "b",
+    "name": "Manahan",
+    "time": "10:13",
+    "formation": "1 K1 WIS + 8 K1 SS + 1 M1 + 1 P",
+    "action": "Ber",
+    "sourceTime": "10:13",
+    "sourceDelta": null,
+    "scheduleDayOffset": 0,
+    "carCount": 11
   },
   {
     "id": "R 17",
@@ -685,6 +853,18 @@ const DEFAULT_DATA = [
     "carCount": 11
   },
   {
+    "id": "R 18",
+    "cat": "b",
+    "name": "Muria",
+    "time": "16:07",
+    "formation": "9 K1 + 1 M1 + 1 P",
+    "action": "Ber",
+    "sourceTime": "16:07",
+    "sourceDelta": null,
+    "scheduleDayOffset": 0,
+    "carCount": 11
+  },
+  {
     "id": "L 13-2",
     "cat": "m",
     "name": "Argo Lawu",
@@ -719,6 +899,18 @@ const DEFAULT_DATA = [
     "carCount": 12
   },
   {
+    "id": "R 76F",
+    "cat": "b",
+    "name": "Borobudur",
+    "time": "16:33",
+    "formation": "8 K1 (NG) + 1 M1 + 1 P",
+    "action": "Ber",
+    "sourceTime": "16:33",
+    "sourceDelta": null,
+    "scheduleDayOffset": 0,
+    "carCount": 10
+  },
+  {
     "id": "R 1",
     "cat": "r",
     "name": "Anggrek",
@@ -740,6 +932,18 @@ const DEFAULT_DATA = [
     "sourceTime": "16:43",
     "sourceDelta": null,
     "scheduleDayOffset": 0
+  },
+  {
+    "id": "R 52",
+    "cat": "b",
+    "name": "Brawijaya",
+    "time": "16:47",
+    "formation": "8 K1 NI + 1 M1 + 1 P",
+    "action": "Ber",
+    "sourceTime": "16:47",
+    "sourceDelta": null,
+    "scheduleDayOffset": 0,
+    "carCount": 10
   },
   {
     "id": "L 58-1",
@@ -775,6 +979,18 @@ const DEFAULT_DATA = [
     "scheduleDayOffset": 0
   },
   {
+    "id": "R 58",
+    "cat": "b",
+    "name": "Sembrani",
+    "time": "18:10",
+    "formation": "2 K1 LUX 26 + 8 K1 SS + 1 M1 + 1 P",
+    "action": "Ber",
+    "sourceTime": "18:10",
+    "sourceDelta": null,
+    "scheduleDayOffset": 0,
+    "carCount": 12
+  },
+  {
     "id": "L 4-1",
     "cat": "d",
     "name": "Anggrek",
@@ -793,6 +1009,18 @@ const DEFAULT_DATA = [
     "formation": "1 K1 WIS + 8 K1 SS + 1 M1 + 1 P",
     "action": "Dat",
     "sourceTime": "18:28",
+    "sourceDelta": null,
+    "scheduleDayOffset": 0,
+    "carCount": 11
+  },
+  {
+    "id": "R 50",
+    "cat": "b",
+    "name": "Gajayana",
+    "time": "18:47",
+    "formation": "1 K1 LUX 26 + 8 K1 + 1 M1 + 1 P",
+    "action": "Ber",
+    "sourceTime": "18:47",
     "sourceDelta": null,
     "scheduleDayOffset": 0,
     "carCount": 11
@@ -832,6 +1060,18 @@ const DEFAULT_DATA = [
     "carCount": 10
   },
   {
+    "id": "R 4",
+    "cat": "b",
+    "name": "Anggrek",
+    "time": "19:30",
+    "formation": "1 T + 8 K1 + 1 M1 + 1 P",
+    "action": "Ber",
+    "sourceTime": "19:30",
+    "sourceDelta": null,
+    "scheduleDayOffset": 0,
+    "carCount": 11
+  },
+  {
     "id": "L 35-2",
     "cat": "m",
     "name": "Argo Anjasmoro",
@@ -854,6 +1094,18 @@ const DEFAULT_DATA = [
     "scheduleDayOffset": 0
   },
   {
+    "id": "R 14",
+    "cat": "b",
+    "name": "Argo Lawu",
+    "time": "20:08",
+    "formation": "2 K1 LUX 26 + 7 K1 + 1 M1 + 1 P",
+    "action": "Ber",
+    "sourceTime": "20:08",
+    "sourceDelta": null,
+    "scheduleDayOffset": 0,
+    "carCount": 11
+  },
+  {
     "id": "L 34-1",
     "cat": "d",
     "name": "Taksaka",
@@ -863,6 +1115,18 @@ const DEFAULT_DATA = [
     "sourceTime": "20:19",
     "sourceDelta": null,
     "scheduleDayOffset": 0
+  },
+  {
+    "id": "R 42",
+    "cat": "b",
+    "name": "Pandalungan",
+    "time": "20:38",
+    "formation": "8 K1 SS + 1 M1 + 1 P + 1 B + 1 K1 Prio",
+    "action": "Ber",
+    "sourceTime": "20:38",
+    "sourceDelta": null,
+    "scheduleDayOffset": 0,
+    "carCount": 12
   },
   {
     "id": "L 62-1",
@@ -888,6 +1152,18 @@ const DEFAULT_DATA = [
     "carCount": 10
   },
   {
+    "id": "R 34",
+    "cat": "b",
+    "name": "Taksaka",
+    "time": "21:33",
+    "formation": "2 K1 LUX 26 + 8 K1 + 1 M1 + 1 P",
+    "action": "Ber",
+    "sourceTime": "21:33",
+    "sourceDelta": null,
+    "scheduleDayOffset": 0,
+    "carCount": 12
+  },
+  {
     "id": "L 45-2",
     "cat": "m",
     "name": "Pandalungan 2",
@@ -897,6 +1173,18 @@ const DEFAULT_DATA = [
     "sourceTime": "21:46",
     "sourceDelta": null,
     "scheduleDayOffset": 0
+  },
+  {
+    "id": "R 62",
+    "cat": "b",
+    "name": "Manahan",
+    "time": "22:11",
+    "formation": "1 K1 WIS + 8 K1 SS + 1 M1 + 1 P",
+    "action": "Ber",
+    "sourceTime": "22:11",
+    "sourceDelta": null,
+    "scheduleDayOffset": 0,
+    "carCount": 11
   },
   {
     "id": "L 36-1",
@@ -942,6 +1230,30 @@ const DEFAULT_DATA = [
     "sourceTime": "22:45",
     "sourceDelta": null,
     "scheduleDayOffset": 0
+  },
+  {
+    "id": "R 36",
+    "cat": "b",
+    "name": "Argo Anjasmoro",
+    "time": "23:02",
+    "formation": "8 K1 SS + 1 M1 + 1 P",
+    "action": "Ber",
+    "sourceTime": "23:02",
+    "sourceDelta": null,
+    "scheduleDayOffset": 0,
+    "carCount": 10
+  },
+  {
+    "id": "R 80F",
+    "cat": "b",
+    "name": "Gajayana Fak",
+    "time": "23:35",
+    "formation": "8 K1 (NG) + 1 M1 + 1 P",
+    "action": "Ber",
+    "sourceTime": "23:35",
+    "sourceDelta": null,
+    "scheduleDayOffset": 0,
+    "carCount": 10
   }
 ];
 
@@ -952,16 +1264,17 @@ const pad=n=>String(n).padStart(2,'0');
 const dateKey=d=>`${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;
 const hhmm=d=>`${pad(d.getHours())}:${pad(d.getMinutes())}`;
 const localInput=d=>dateKey(d)+'T'+hhmm(d);
-const labels={r:'Rangkaian DAT JAKK',d:'Lok dinas',m:'Lok mantan / pulang'};
+const labels={r:'Rangkaian DAT JAKK',b:'Rangkaian BER JAKK',d:'Lok dinas',m:'Lok mantan / pulang'};const isR=c=>c==='r'||c==='b';
 let data=structuredClone(DEFAULT_DATA),history=[],cat='r',view='live',editing=null;
-function validData(a){return Array.isArray(a)&&a.length>0&&new Set(a.map(x=>x?.id?.toUpperCase())).size===a.length&&a.every(x=>x&&typeof x.id==='string'&&/^[A-Z0-9/ -]{1,50}$/i.test(x.id)&&x.id.trim()&&['r','d','m'].includes(x.cat)&&typeof x.name==='string'&&x.name.trim()&&typeof x.formation==='string'&&/^([01]\d|2[0-3]):[0-5]\d$/.test(x.time)&&['Dat','Ber'].includes(x.action)&&(x.hidden===undefined||typeof x.hidden==='boolean'))}
-function validHistory(a,schedules=data){return Array.isArray(a)&&a.every(x=>x&&typeof x.uid==='string'&&typeof x.report==='string'&&['r','d','m'].includes(x.cat)&&typeof x.id==='string'&&typeof x.schedule==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(x.day)&&Number.isFinite(new Date(x.actual).getTime()))}
-try{const saved=JSON.parse(localStorage.getItem(KEY));if(saved&&validData(saved.data)&&validHistory(saved.history,saved.data)){data=saved.data;history=saved.history}}catch(e){setTimeout(()=>toast('Penyimpanan tidak tersedia atau data tidak terbaca. Unduh cadangan.'),500)}
+function validData(a){return Array.isArray(a)&&a.length>0&&new Set(a.map(x=>x?.id?.toUpperCase())).size===a.length&&a.every(x=>x&&typeof x.id==='string'&&/^[A-Z0-9/ -]{1,50}$/i.test(x.id)&&x.id.trim()&&['r','b','d','m'].includes(x.cat)&&typeof x.name==='string'&&x.name.trim()&&typeof x.formation==='string'&&/^([01]\d|2[0-3]):[0-5]\d$/.test(x.time)&&['Dat','Ber'].includes(x.action)&&(x.hidden===undefined||typeof x.hidden==='boolean'))}
+function validHistory(a,schedules=data){return Array.isArray(a)&&a.every(x=>x&&typeof x.uid==='string'&&typeof x.report==='string'&&['r','b','d','m'].includes(x.cat)&&typeof x.id==='string'&&typeof x.schedule==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(x.day)&&Number.isFinite(new Date(x.actual).getTime()))}
+function migrate2(){let ids=new Set(data.map(d=>d.id.toUpperCase()));DEFAULT_DATA.filter(d=>d.cat==='b'&&!ids.has(d.id.toUpperCase())).forEach(d=>data.push(structuredClone(d)));let r41=data.find(d=>d.id==='R 41');if(r41&&r41.formation==='8 K1 SS + 1 M1 + 1 P + 1 B/BP'){r41.formation='8 K1 SS + 1 M1 + 1 P + 1 B + 1 K1 Prio';r41.carCount=12}setTimeout(persist,0)}
+try{const saved=JSON.parse(localStorage.getItem(KEY));if(saved&&validData(saved.data)&&validHistory(saved.history,saved.data)){data=saved.data;history=saved.history;if(!(saved.version>=2))migrate2()}}catch(e){setTimeout(()=>toast('Penyimpanan tidak tersedia atau data tidak terbaca. Unduh cadangan.'),500)}
 function rekapWindow(){let f=$('#r2from').value||'00:00',u=$('#r2to').value||'23:59',now=new Date(),d0=new Date(now),d1=new Date(now);if(f>u){if(hhmm(now)>=f)d1.setDate(d1.getDate()+1);else d0.setDate(d0.getDate()-1)}return [new Date(dateKey(d0)+'T'+f+':00'),new Date(dateKey(d1)+'T'+u+':59')]}
 function rangeLabel(){let f=$('#r2from').value,u=$('#r2to').value;return f||u?` (${f||'00:00'}–${u||'23:59'})`:''}
 function cleanSF(s){return typeof s==='string'?s.replace(/ ?SS\(NG\)/g,'').replace(/ {2,}/g,' ').trim():s}
 function cleanAll(){let n=0;data.forEach(d=>{let f=cleanSF(d.formation);if(f!==d.formation){d.formation=f;n++}});history.forEach(h=>{let f=cleanSF(h.formation),rp=h.report.replace(/ ?SS\(NG\)/g,'');if(f!==h.formation||rp!==h.report){h.formation=f;h.report=rp;n++}});return n}
-function persist(){try{localStorage.setItem(KEY,JSON.stringify({version:1,data,history}));return true}catch(e){toast('Gagal menyimpan di browser. Segera unduh cadangan.');return false}}
+function persist(){try{localStorage.setItem(KEY,JSON.stringify({version:2,data,history}));return true}catch(e){toast('Gagal menyimpan di browser. Segera unduh cadangan.');return false}}
 if(cleanAll())persist();
 function toast(s){$('#toast').textContent=s;$('#toast').style.display='block';clearTimeout(toast.timer);toast.timer=setTimeout(()=>$('#toast').style.display='none',4500)}
 function scheduled(d,day){return new Date(day+'T'+d.time+':00')}
@@ -975,20 +1288,20 @@ function render(){const day=dateKey(new Date()),q=$('#search').value.trim().toLo
 if(view==='live'){let now=new Date(),cutoff=now.getTime()-60*60*1000;let rows=data.filter(d=>d.cat===cat&&!d.hidden&&match(d,q)&&($('#all').checked||scheduled(d,day).getTime()>cutoff)).map(d=>({d}));rows.sort((a,b)=>a.d.time.localeCompare(b.d.time));$('#content').innerHTML=rows.map(({d})=>{let done=record(d,day);let real=done?hhmm(new Date(done.actual)):'';return `<div class="row"><div class="time">${d.time}<small>${d.action} Jakk</small></div><div><div class="identity"><span class="number">${esc(d.id)}</span>${done?`<span class="realization">✓ Realisasi ${real}</span>`:'<span class="pending">Belum dicatat</span>'}</div><div class="name">${esc(d.name)}</div><small class="formation">${esc(d.formation||'Lokomotif')}</small></div><div class="actions">${done?`<button data-do="copy" data-uid="${esc(done.uid)}">Salin</button>`:'<button class="primary" data-do="tap" data-id="'+esc(d.id)+'">● TAP IN</button>'}<button data-do="manual" data-id="${esc(d.id)}">${done?'Edit jam':'Isi jam'}</button></div></div>`}).join('')||'<div class="empty">Tidak ada KA / lok yang cocok.</div>'}
 if(view==='schedule'){let rows=data.filter(d=>match(d,q)&&($('#scope').value==='all'||d.cat===$('#scope').value)).sort((a,b)=>a.time.localeCompare(b.time));$('#content').innerHTML='<div class="history-tools"><button class="primary" data-do="add">+ Tambah KA / Lok</button></div><div class="table-wrap"><table><thead><tr><th>JAM TEPAT</th><th>NOMOR / KATEGORI</th><th>NAMA KA / LOK</th><th>GERAK</th><th>STAMFORMASI NORMAL</th><th></th></tr></thead><tbody>'+rows.map(d=>`<tr><td><b>${d.time}</b></td><td>${esc(d.id)}<small style="display:block;color:#738098">${labels[d.cat]}</small></td><td>${esc(d.name)}</td><td>${d.action} Jakk</td><td>${esc(d.formation||'—')}</td><td><span class="visibility-status">${d.hidden?'Disembunyikan':'Tampil'}</span><button data-do="toggle" data-id="${esc(d.id)}">${d.hidden?'Tampilkan':'Sembunyikan'}</button> <button data-do="schedule" data-id="${esc(d.id)}">Reschedule</button></td></tr>`).join('')+'</tbody></table></div>'}
 if(view==='history'){let rows=history.filter(h=>($('#oldHistory').checked||h.actual.slice(0,10)===day)&&($('#scope').value==='all'||h.cat===$('#scope').value)&&(h.report.toLowerCase().includes(q))).sort((a,b)=>new Date(b.actual)-new Date(a.actual));window.visibleHistory=rows;$('#content').innerHTML='<div class="history-tools"><button class="primary" id="copyAll">Salin semua hasil</button><button id="downloadReports">Unduh TXT</button></div>'+ (rows.map(h=>`<div class="history-item"><div class="identity"><span class="number">${esc(h.id)}</span><span class="realization">Realisasi ${hhmm(new Date(h.actual))}</span></div><div class="history-meta">${h.corrects?'Koreksi · ':''}${labels[h.cat]} · Jadwal ${esc(h.day)} ${esc(h.schedule)} · Aktual ${esc(h.actual.replace('T',' '))}</div><div class="report-preview">${esc(h.report)}</div><div class="actions"><button data-do="copy" data-uid="${esc(h.uid)}">Salin</button><button data-do="correct" data-uid="${esc(h.uid)}">Koreksi</button><button data-do="delete" data-uid="${esc(h.uid)}">Hapus</button></div></div>`).join('')||'<div class="empty">Belum ada laporan pada tanggal ini.</div>')}
-if(view==='rekap2'){let w=rekapWindow(),last=new Map();history.filter(h=>{let a=new Date(h.actual);return a>=w[0]&&a<=w[1]}).forEach(h=>last.set(h.id+'|'+h.actual.slice(0,10),h));let rows=[...last.values()].filter(h=>($('#scope').value==='all'||h.cat===$('#scope').value)&&h.id.toLowerCase().includes(q)).sort((a,b)=>new Date(a.actual)-new Date(b.actual)).map(h=>({id:h.id,cat:h.cat,act:(data.find(d=>d.id===h.id)||{}).action||(h.cat==='m'?'Ber':'Dat'),jam:hhmm(new Date(h.actual)),sch:h.schedule,n:difference(new Date(h.actual),new Date(h.day+'T'+h.schedule+':00'))}));window.rekap2Text=rows.length?'REKAP JAKK '+w[0].toLocaleDateString('id-ID',{weekday:'long',day:'numeric',month:'long',year:'numeric'})+rangeLabel()+'\n\n'+rows.map(x=>`${x.id} ${x.act} ${x.jam}`+(Number.isFinite(x.n)?' '+deltaText(x.n):'')).join('\n'):'';$('#content').innerHTML='<div class="history-tools"><button class="primary" id="copyRekap2">Salin rekap V2</button><button id="downloadRekap2">Unduh TXT</button></div>'+(rows.length?'<div class="table-wrap"><table><thead><tr><th>JAM</th><th>NOMOR KA / LOK</th><th>GERAK</th><th>JADWAL</th><th>KETERANGAN</th><th>KATEGORI</th></tr></thead><tbody>'+rows.map(x=>`<tr><td><b>${x.jam}</b></td><td>${esc(x.id)}</td><td>${x.act==='Dat'?'Datang':'Berangkat'}</td><td>${esc(x.sch)}</td><td>${delayBadge(x.n)}</td><td><small>${labels[x.cat]}</small></td></tr>`).join('')+'</tbody></table></div>':'<div class="empty">'+(rangeLabel()?'Tidak ada realisasi pada rentang jam ini.':'Belum ada realisasi yang dicatat hari ini.')+'</div>')}
+if(view==='rekap2'){let w=rekapWindow(),last=new Map();history.filter(h=>{let a=new Date(h.actual);return a>=w[0]&&a<=w[1]}).forEach(h=>last.set(h.id+'|'+h.actual.slice(0,10),h));let rows=[...last.values()].filter(h=>($('#scope').value==='all'||h.cat===$('#scope').value)&&h.id.toLowerCase().includes(q)).sort((a,b)=>new Date(a.actual)-new Date(b.actual)).map(h=>({id:h.id,cat:h.cat,act:(data.find(d=>d.id===h.id)||{}).action||(['m','b'].includes(h.cat)?'Ber':'Dat'),jam:hhmm(new Date(h.actual)),sch:h.schedule,n:difference(new Date(h.actual),new Date(h.day+'T'+h.schedule+':00'))}));window.rekap2Text=rows.length?'REKAP JAKK '+w[0].toLocaleDateString('id-ID',{weekday:'long',day:'numeric',month:'long',year:'numeric'})+rangeLabel()+'\n\n'+rows.map(x=>`${x.id} ${x.act} ${x.jam}`+(Number.isFinite(x.n)?' '+deltaText(x.n):'')).join('\n'):'';$('#content').innerHTML='<div class="history-tools"><button class="primary" id="copyRekap2">Salin rekap V2</button><button id="downloadRekap2">Unduh TXT</button></div>'+(rows.length?'<div class="table-wrap"><table><thead><tr><th>JAM</th><th>NOMOR KA / LOK</th><th>GERAK</th><th>JADWAL</th><th>KETERANGAN</th><th>KATEGORI</th></tr></thead><tbody>'+rows.map(x=>`<tr><td><b>${x.jam}</b></td><td>${esc(x.id)}</td><td>${x.act==='Dat'?'Datang':'Berangkat'}</td><td>${esc(x.sch)}</td><td>${delayBadge(x.n)}</td><td><small>${labels[x.cat]}</small></td></tr>`).join('')+'</tbody></table></div>':'<div class="empty">'+(rangeLabel()?'Tidak ada realisasi pada rentang jam ini.':'Belum ada realisasi yang dicatat hari ini.')+'</div>')}
 }
 function field(label,id,type,value,extra=''){return `<label>${label}<input id="${id}" type="${type}" value="${esc(value)}" ${extra}></label>`}
-function openAdd(){editing={mode:'add'};$('#modalLabel').textContent='JADWAL BARU';$('#modalTitle').textContent='Tambah KA / Lok';$('#fields').innerHTML=field('Nomor KA / lok','fId','text','','required maxlength="50" placeholder="Contoh: D1/R7011"')+field('Nama KA / lok','fName','text','','required maxlength="100"')+`<label>Kategori<select id="fCat"><option value="r">Rangkaian DAT JAKK</option><option value="d">Lok dinas</option><option value="m">Lok mantan / pulang</option></select></label>`+field('Jam tepat','fTime','time','','required')+`<label>Gerak<select id="fAction"><option value="Dat">Datang</option><option value="Ber">Berangkat</option></select></label>`+field('Stamformasi normal (untuk rangkaian)','fFormation','text','','maxlength="200" placeholder="Contoh: 8K1 1M 1P"');$('#fCat').value=$('#scope').value==='all'?cat:$('#scope').value;function defaults(){$('#fAction').value=$('#fCat').value==='m'?'Ber':'Dat';$('#fFormation').required=$('#fCat').value==='r'}$('#fCat').onchange=defaults;defaults();$('#modal').showModal()}
+function openAdd(){editing={mode:'add'};$('#modalLabel').textContent='JADWAL BARU';$('#modalTitle').textContent='Tambah KA / Lok';$('#fields').innerHTML=field('Nomor KA / lok','fId','text','','required maxlength="50" placeholder="Contoh: D1/R7011"')+field('Nama KA / lok','fName','text','','required maxlength="100"')+`<label>Kategori<select id="fCat"><option value="r">Rangkaian DAT JAKK</option><option value="b">Rangkaian BER JAKK</option><option value="d">Lok dinas</option><option value="m">Lok mantan / pulang</option></select></label>`+field('Jam tepat','fTime','time','','required')+`<label>Gerak<select id="fAction"><option value="Dat">Datang</option><option value="Ber">Berangkat</option></select></label>`+field('Stamformasi normal (untuk rangkaian)','fFormation','text','','maxlength="200" placeholder="Contoh: 8K1 1M 1P"');$('#fCat').value=$('#scope').value==='all'?cat:$('#scope').value;function defaults(){$('#fAction').value=['m','b'].includes($('#fCat').value)?'Ber':'Dat';$('#fFormation').required=isR($('#fCat').value)}$('#fCat').onchange=defaults;defaults();$('#modal').showModal()}
 function openEntry(id,mode,unused,existing){let d=data.find(d=>d.id===id);if(!d)return toast(id+' tidak ada di jadwal perangkat ini.');let now=new Date(),day=dateKey(now),prev=existing||record(d,day);editing={id,mode,prev,day:existing?existing.actual.slice(0,10):day};$('#modalLabel').textContent=mode==='schedule'?'UBAH JADWAL':'ISI JAM · '+editing.day;$('#modalTitle').textContent=d.id+' · '+d.name;
 if(mode==='tap'){saveEntry(d,localInput(now),d.formation,'S.21 Lengkap',null);return}
-if(mode==='schedule'){$('#fields').innerHTML=field('Nama KA / lok','fName','text',d.name,'required maxlength="100"')+field('Jadwal tepat','fTime','time',d.time,'required')+`<label>Gerak<select id="fAction"><option ${d.action==='Dat'?'selected':''}>Dat</option><option ${d.action==='Ber'?'selected':''}>Ber</option></select></label>`+(d.cat==='r'?field('Stamformasi normal','fFormation','text',d.formation,'required maxlength="200"'):'')}
-else{$('#fields').innerHTML=field('Jam realisasi','fActual','time',prev?hhmm(new Date(prev.actual)):hhmm(now),'required')+'<p id="deltaPreview"></p><details><summary>Ubah stamformasi / keterangan S.21</summary>'+(d.cat==='r'?field('Stamformasi','fFormation','text',prev?.formation??d.formation,'required maxlength="200"'):'')+field('Keterangan','fS21','text',prev?.s21??'S.21 Lengkap','required maxlength="200"')+'</details>';$('#fActual').addEventListener('input',preview);preview()}
+if(mode==='schedule'){$('#fields').innerHTML=field('Nama KA / lok','fName','text',d.name,'required maxlength="100"')+field('Jadwal tepat','fTime','time',d.time,'required')+`<label>Gerak<select id="fAction"><option ${d.action==='Dat'?'selected':''}>Dat</option><option ${d.action==='Ber'?'selected':''}>Ber</option></select></label>`+(isR(d.cat)?field('Stamformasi normal','fFormation','text',d.formation,'required maxlength="200"'):'')}
+else{$('#fields').innerHTML=field('Jam realisasi','fActual','time',prev?hhmm(new Date(prev.actual)):hhmm(now),'required')+'<p id="deltaPreview"></p><details><summary>Ubah stamformasi / keterangan S.21</summary>'+(isR(d.cat)?field('Stamformasi','fFormation','text',prev?.formation??d.formation,'required maxlength="200"'):'')+field('Keterangan','fS21','text',prev?.s21??'S.21 Lengkap','required maxlength="200"')+'</details>';$('#fActual').addEventListener('input',preview);preview()}
 $('#modal').showModal()}
 function actualDay(){return editing.prev&&editing.prev.actual.slice(0,10)!==dateKey(new Date())?editing.day:dateKey(new Date())}
 function scheduleFor(d,actual,prev){return prev?new Date(prev.day+'T'+prev.schedule):closestSchedule(d,new Date(actual))}
 function preview(){let d=data.find(d=>d.id===editing.id),actual=actualDay()+'T'+$('#fActual').value,s=scheduleFor(d,actual,editing.prev),n=difference(new Date(actual),s);$('#deltaPreview').textContent=Number.isFinite(n)?`Jadwal ${hhmm(s)} · ${deltaText(n)}`:''}
-function saveEntry(d,actual,formation,s21,prev){formation=cleanSF(formation);let schedule=scheduleFor(d,actual,prev),n=difference(new Date(actual),schedule);if(!Number.isFinite(n))return toast('Jam tidak valid.');let name=d.cat==='r'?d.name:'Dinas Lok '+d.name;let report=`${d.id} *${name}* ${d.action} Jakk ${hhmm(new Date(actual))} ${deltaText(n)}${d.cat==='r'?'\nSf '+formation+', ':', '}${s21}`;let h={uid:String(Date.now())+'-'+Math.random().toString(16).slice(2),id:d.id,cat:d.cat,day:dateKey(schedule),actual,schedule:hhmm(schedule),formation,s21,report,corrects:prev?.uid||null};history.push(h);let saved=persist();queuePush(h);$('#modal').close();render();if(saved)toast(`${d.id} · realisasi ${hhmm(new Date(actual))} tersimpan`)}
-$('#entry').onsubmit=e=>{e.preventDefault();if(editing.mode==='add'){let d={id:$('#fId').value.trim().toUpperCase(),name:$('#fName').value.trim(),cat:$('#fCat').value,time:$('#fTime').value,action:$('#fAction').value,formation:cleanSF($('#fFormation').value.trim()),hidden:false};if(data.some(x=>x.id.toUpperCase()===d.id))return toast('Nomor sudah ada. Gunakan nomor lain atau edit jadwal yang ada.');if(!validData([d])||(d.cat==='r'&&!d.formation))return toast('Lengkapi nomor, nama, jam, dan stamformasi rangkaian.');data.push(d);let saved=persist();$('#modal').close();$('#search').value='';$('#scope').value='all';render();if(saved)toast(d.id+' ditambahkan ke jadwal.');return}const d=data.find(d=>d.id===editing.id);if(editing.mode==='schedule'){d.name=$('#fName').value.trim();d.time=$('#fTime').value;d.action=$('#fAction').value;if(d.cat==='r')d.formation=cleanSF($('#fFormation').value.trim());let saved=persist();$('#modal').close();render();if(saved)toast('Jadwal diperbarui.');return}saveEntry(d,actualDay()+'T'+$('#fActual').value,d.cat==='r'?$('#fFormation').value.trim():'',$('#fS21').value.trim(),editing.prev)};
+function saveEntry(d,actual,formation,s21,prev){formation=cleanSF(formation);let schedule=scheduleFor(d,actual,prev),n=difference(new Date(actual),schedule);if(!Number.isFinite(n))return toast('Jam tidak valid.');let name=isR(d.cat)?d.name:'Dinas Lok '+d.name;let report=`${d.id} *${name}* ${d.action} Jakk ${hhmm(new Date(actual))} ${deltaText(n)}${isR(d.cat)?'\nSf '+formation+', ':', '}${s21}`;let h={uid:String(Date.now())+'-'+Math.random().toString(16).slice(2),id:d.id,cat:d.cat,day:dateKey(schedule),actual,schedule:hhmm(schedule),formation,s21,report,corrects:prev?.uid||null};history.push(h);let saved=persist();queuePush(h);$('#modal').close();render();if(saved)toast(`${d.id} · realisasi ${hhmm(new Date(actual))} tersimpan`)}
+$('#entry').onsubmit=e=>{e.preventDefault();if(editing.mode==='add'){let d={id:$('#fId').value.trim().toUpperCase(),name:$('#fName').value.trim(),cat:$('#fCat').value,time:$('#fTime').value,action:$('#fAction').value,formation:cleanSF($('#fFormation').value.trim()),hidden:false};if(data.some(x=>x.id.toUpperCase()===d.id))return toast('Nomor sudah ada. Gunakan nomor lain atau edit jadwal yang ada.');if(!validData([d])||(isR(d.cat)&&!d.formation))return toast('Lengkapi nomor, nama, jam, dan stamformasi rangkaian.');data.push(d);let saved=persist();$('#modal').close();$('#search').value='';$('#scope').value='all';render();if(saved)toast(d.id+' ditambahkan ke jadwal.');return}const d=data.find(d=>d.id===editing.id);if(editing.mode==='schedule'){d.name=$('#fName').value.trim();d.time=$('#fTime').value;d.action=$('#fAction').value;if(isR(d.cat))d.formation=cleanSF($('#fFormation').value.trim());let saved=persist();$('#modal').close();render();if(saved)toast('Jadwal diperbarui.');return}saveEntry(d,actualDay()+'T'+$('#fActual').value,isR(d.cat)?$('#fFormation').value.trim():'',$('#fS21').value.trim(),editing.prev)};
 function showReport(s){$('#report').value=s;$('#reportModal').showModal()}
 async function copy(s){try{await navigator.clipboard.writeText(s);toast('Laporan berhasil disalin.')}catch(e){$('#report').value=s;if(!$('#reportModal').open)$('#reportModal').showModal();$('#report').focus();$('#report').select();try{if(!document.execCommand('copy'))throw Error();toast('Laporan berhasil disalin.')}catch(e){toast('Teks dipilih. Tekan Ctrl+C untuk menyalin.')}}}
 function download(name,s,type='text/plain'){let url=URL.createObjectURL(new Blob([s],{type})),a=document.createElement('a');a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),1500)}
@@ -1009,7 +1322,7 @@ let sync={};try{sync=JSON.parse(localStorage.getItem(SKEY))||{}}catch(e){}
 sync.pin=typeof sync.pin==='string'?sync.pin:'';sync.since=sync.since||null;sync.push=Array.isArray(sync.push)?sync.push:[];sync.del=Array.isArray(sync.del)?sync.del:[];sync.dead=Array.isArray(sync.dead)?sync.dead:[];
 let syncBusy=false,syncAgain=false,syncState=sync.pin?'busy':'off';
 function saveSync(){try{localStorage.setItem(SKEY,JSON.stringify(sync))}catch(e){}}
-function validEntry(x){return !!x&&typeof x.uid==='string'&&typeof x.report==='string'&&typeof x.id==='string'&&['r','d','m'].includes(x.cat)&&/^\d{4}-\d{2}-\d{2}$/.test(x.day)&&typeof x.schedule==='string'&&Number.isFinite(new Date(x.actual).getTime())}
+function validEntry(x){return !!x&&typeof x.uid==='string'&&typeof x.report==='string'&&typeof x.id==='string'&&['r','b','d','m'].includes(x.cat)&&/^\d{4}-\d{2}-\d{2}$/.test(x.day)&&typeof x.schedule==='string'&&Number.isFinite(new Date(x.actual).getTime())}
 async function rpc(fn,body){let r=await fetch(SB_URL+'/rest/v1/rpc/'+fn,{method:'POST',headers:{apikey:SB_KEY,'Content-Type':'application/json'},body:JSON.stringify(body),cache:'no-store'});if(!r.ok)throw Error('HTTP '+r.status);return r.json()}
 function showSync(){let b=$('#online');if(!b)return;b.textContent=syncState==='off'?'🔒 Online':syncState==='err'?'🟠 Offline':'🟢 Online';b.title=syncState==='off'?'Masukkan PIN agar riwayat & Rekap V2 tersinkron online':syncState==='err'?'Gagal terhubung; data tetap tersimpan di perangkat dan dikirim otomatis saat sinyal kembali':'Online: riwayat & Rekap V2 tersinkron (cek tiap 5 detik). Klik untuk keluar.'}
 function queuePush(h){if(!sync.pin)return;sync.push.push(h.uid);saveSync();syncNow()}

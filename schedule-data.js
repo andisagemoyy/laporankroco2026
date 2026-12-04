@@ -1,6 +1,6 @@
 window.JAKK_SCHEDULE = {
   "source": "Rekap_JAKK_L_R_GAPEKA_2026 (2).pdf",
-  "formationSource": "REKAP SF KA DAO JAKK.pdf",
+  "formationSource": "REKAP SF KA DAO JAKK.pdf; Jadwal_KA_Jakarta_Kota_GAPEKA_2026_3.pdf",
   "effectiveDate": "1 Desember 2026",
   "station": "Jakarta Kota",
   "includedGroups": {
@@ -9,7 +9,8 @@ window.JAKK_SCHEDULE = {
       "R DATANG JAKK"
     ],
     "departures": [
-      "L MANTAN PULANG"
+      "L MANTAN PULANG",
+      "R BERANGKAT JAKK"
     ]
   },
   "counts": {
@@ -17,7 +18,8 @@ window.JAKK_SCHEDULE = {
     "lMantanPulang": 27,
     "rDatangJakk": 26,
     "arrivals": 53,
-    "departures": 27
+    "departures": 53,
+    "rBerangkatJakk": 26
   },
   "categories": {
     "L DINAS DATANG": [
@@ -105,6 +107,34 @@ window.JAKK_SCHEDULE = {
       "R 35",
       "R 45",
       "R 33"
+    ],
+    "R BERANGKAT JAKK": [
+      "R 54",
+      "R 130",
+      "R 26",
+      "R 132",
+      "R 64F",
+      "R 32",
+      "R 20",
+      "R 138",
+      "R 2",
+      "R 16",
+      "R 56",
+      "R 46",
+      "R 126",
+      "R 60",
+      "R 18",
+      "R 76F",
+      "R 52",
+      "R 58",
+      "R 50",
+      "R 4",
+      "R 14",
+      "R 42",
+      "R 34",
+      "R 62",
+      "R 36",
+      "R 80F"
     ]
   },
   "arrivals": [
@@ -355,6 +385,14 @@ window.JAKK_SCHEDULE = {
       "L 19-2"
     ],
     [
+      "04:56",
+      "R 54"
+    ],
+    [
+      "05:07",
+      "R 130"
+    ],
+    [
       "05:37",
       "L 3-2"
     ],
@@ -363,8 +401,32 @@ window.JAKK_SCHEDULE = {
       "L 41-2"
     ],
     [
+      "05:49",
+      "R 26"
+    ],
+    [
+      "06:05",
+      "R 132"
+    ],
+    [
+      "06:25",
+      "R 64F"
+    ],
+    [
+      "06:40",
+      "R 32"
+    ],
+    [
       "06:45",
       "L 57-2"
+    ],
+    [
+      "06:53",
+      "R 20"
+    ],
+    [
+      "07:05",
+      "R 138"
     ],
     [
       "07:11",
@@ -375,12 +437,36 @@ window.JAKK_SCHEDULE = {
       "L 61-2"
     ],
     [
+      "07:24",
+      "R 2"
+    ],
+    [
+      "07:53",
+      "R 16"
+    ],
+    [
+      "08:21",
+      "R 56"
+    ],
+    [
+      "08:41",
+      "R 46"
+    ],
+    [
+      "09:12",
+      "R 126"
+    ],
+    [
       "09:50",
       "L 79F-2"
     ],
     [
       "10:09",
       "L 51-2"
+    ],
+    [
+      "10:13",
+      "R 60"
     ],
     [
       "11:50",
@@ -399,6 +485,10 @@ window.JAKK_SCHEDULE = {
       "L 29-2"
     ],
     [
+      "16:07",
+      "R 18"
+    ],
+    [
       "16:15",
       "L 13-2"
     ],
@@ -407,12 +497,28 @@ window.JAKK_SCHEDULE = {
       "L 137-2"
     ],
     [
+      "16:33",
+      "R 76F"
+    ],
+    [
       "16:43",
       "L 55-2"
     ],
     [
+      "16:47",
+      "R 52"
+    ],
+    [
       "16:57",
       "L 1-2"
+    ],
+    [
+      "18:10",
+      "R 58"
+    ],
+    [
+      "18:47",
+      "R 50"
     ],
     [
       "18:54",
@@ -423,12 +529,40 @@ window.JAKK_SCHEDULE = {
       "L 35-2"
     ],
     [
+      "19:30",
+      "R 4"
+    ],
+    [
+      "20:08",
+      "R 14"
+    ],
+    [
+      "20:38",
+      "R 42"
+    ],
+    [
+      "21:33",
+      "R 34"
+    ],
+    [
       "21:46",
       "L 45-2"
     ],
     [
+      "22:11",
+      "R 62"
+    ],
+    [
       "22:45",
       "L 33-2"
+    ],
+    [
+      "23:02",
+      "R 36"
+    ],
+    [
+      "23:35",
+      "R 80F"
     ]
   ],
   "stamformasiRDatang": {
@@ -562,6 +696,137 @@ window.JAKK_SCHEDULE = {
       "susunan": "8 K1 SS + 1 M1 + 1 P",
       "jumlahKereta": 10
     }
+  },
+  "stamformasiRBerangkat": {
+    "R 54": {
+      "name": "Brawijaya",
+      "formation": "8 K1 NI + 1 M1 + 1 P",
+      "carCount": 10
+    },
+    "R 130": {
+      "name": "Papandayan",
+      "formation": "1 K1 WIS + 3 K1 SS + 4 K3 SS + 1 M1 + 1 P",
+      "carCount": 10
+    },
+    "R 26": {
+      "name": "Muria",
+      "formation": "9 K1 NI + 1 M1 + 1 P",
+      "carCount": 11
+    },
+    "R 132": {
+      "name": "Parahyangan",
+      "formation": "1 K1 LUX 26 + 8 K1 + 1 M1 + 1 P",
+      "carCount": 11
+    },
+    "R 64F": {
+      "name": "Purwojaya",
+      "formation": "8 K1 NI + 1 M1 + 1 P",
+      "carCount": 10
+    },
+    "R 32": {
+      "name": "Taksaka",
+      "formation": "2 K1 LUX 26 + 8 K1 + 1 M1 + 1 P",
+      "carCount": 12
+    },
+    "R 20": {
+      "name": "Muria",
+      "formation": "9 K1 + 1 M1 + 1 P",
+      "carCount": 11
+    },
+    "R 138": {
+      "name": "Parahyangan",
+      "formation": "8 K1 SS + 1 M1 + 1 P",
+      "carCount": 10
+    },
+    "R 2": {
+      "name": "Anggrek",
+      "formation": "1 T + 8 K1 + 1 M1 + 1 P",
+      "carCount": 11
+    },
+    "R 16": {
+      "name": "Argo Dwipangga",
+      "formation": "2 K1 LUX 26 + 7 K1 + 1 M1 + 1 P",
+      "carCount": 11
+    },
+    "R 56": {
+      "name": "Sembrani",
+      "formation": "2 K1 LUX 26 + 8 K1 SS + 1 M1 + 1 P",
+      "carCount": 12
+    },
+    "R 46": {
+      "name": "Pandalungan 2",
+      "formation": "8 K1 SS + 1 M1 + 1 P",
+      "carCount": 10
+    },
+    "R 126": {
+      "name": "Batavia",
+      "formation": "4 K1 + 4 K3 + 1 M1 + 1 P",
+      "carCount": 10
+    },
+    "R 60": {
+      "name": "Manahan",
+      "formation": "1 K1 WIS + 8 K1 SS + 1 M1 + 1 P",
+      "carCount": 11
+    },
+    "R 18": {
+      "name": "Muria",
+      "formation": "9 K1 + 1 M1 + 1 P",
+      "carCount": 11
+    },
+    "R 76F": {
+      "name": "Borobudur",
+      "formation": "8 K1 (NG) + 1 M1 + 1 P",
+      "carCount": 10
+    },
+    "R 52": {
+      "name": "Brawijaya",
+      "formation": "8 K1 NI + 1 M1 + 1 P",
+      "carCount": 10
+    },
+    "R 58": {
+      "name": "Sembrani",
+      "formation": "2 K1 LUX 26 + 8 K1 SS + 1 M1 + 1 P",
+      "carCount": 12
+    },
+    "R 50": {
+      "name": "Gajayana",
+      "formation": "1 K1 LUX 26 + 8 K1 + 1 M1 + 1 P",
+      "carCount": 11
+    },
+    "R 4": {
+      "name": "Anggrek",
+      "formation": "1 T + 8 K1 + 1 M1 + 1 P",
+      "carCount": 11
+    },
+    "R 14": {
+      "name": "Argo Lawu",
+      "formation": "2 K1 LUX 26 + 7 K1 + 1 M1 + 1 P",
+      "carCount": 11
+    },
+    "R 42": {
+      "name": "Pandalungan",
+      "formation": "8 K1 SS + 1 M1 + 1 P + 1 B + 1 K1 Prio",
+      "carCount": 12
+    },
+    "R 34": {
+      "name": "Taksaka",
+      "formation": "2 K1 LUX 26 + 8 K1 + 1 M1 + 1 P",
+      "carCount": 12
+    },
+    "R 62": {
+      "name": "Manahan",
+      "formation": "1 K1 WIS + 8 K1 SS + 1 M1 + 1 P",
+      "carCount": 11
+    },
+    "R 36": {
+      "name": "Argo Anjasmoro",
+      "formation": "8 K1 SS + 1 M1 + 1 P",
+      "carCount": 10
+    },
+    "R 80F": {
+      "name": "Gajayana Fak",
+      "formation": "8 K1 (NG) + 1 M1 + 1 P",
+      "carCount": 10
+    }
   }
 };
-

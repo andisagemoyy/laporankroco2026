@@ -4,6 +4,7 @@ Acuan berlaku mulai **1 Desember 2026**; database versi mandiri langsung aktif s
 
 Nomor dan jam: Rekap_JAKK_L_R_GAPEKA_2026 (2).pdf, halaman 1, 2, dan 4.
 Nama, susunan stamformasi, dan jumlah kereta R datang: REKAP SF KA DAO JAKK.pdf, bagian A Kedatangan, halaman 1–2.
+Jam R berangkat JAKK dan stamformasinya: Jadwal_KA_Jakarta_Kota_GAPEKA_2026_3.pdf (kolom BERANGKAT JAKK).
 
 ## L DINAS DATANG
 
@@ -103,3 +104,34 @@ Nama, susunan stamformasi, dan jumlah kereta R datang: REKAP SF KA DAO JAKK.pdf,
 LL 108 adalah pengecualian Lok Langsir pada kelompok L Mantan Pulang, pukul 00:25. LL 107 datang pukul 01:22.
 
 Perbedaan nama pada R 13, R 15, dan R 45 mengikuti PDF stamformasi; nama lok pada kedua kelompok L tetap mengikuti PDF jadwal.
+
+## R BERANGKAT JAKK
+
+| Nomor | Nama KA | Gerak | Jam | Stamformasi | Jumlah kereta |
+|---|---|---|---|---|---:|
+| R 54 | Brawijaya | Ber | 04:56 | 8 K1 NI + 1 M1 + 1 P | 10 |
+| R 130 | Papandayan | Ber | 05:07 | 1 K1 WIS + 3 K1 SS + 4 K3 SS + 1 M1 + 1 P | 10 |
+| R 26 | Muria | Ber | 05:49 | 9 K1 NI + 1 M1 + 1 P | 11 |
+| R 132 | Parahyangan | Ber | 06:05 | 1 K1 LUX 26 + 8 K1 + 1 M1 + 1 P | 11 |
+| R 64F | Purwojaya | Ber | 06:25 | 8 K1 NI + 1 M1 + 1 P | 10 |
+| R 32 | Taksaka | Ber | 06:40 | 2 K1 LUX 26 + 8 K1 + 1 M1 + 1 P | 12 |
+| R 20 | Muria | Ber | 06:53 | 9 K1 + 1 M1 + 1 P | 11 |
+| R 138 | Parahyangan | Ber | 07:05 | 8 K1 SS + 1 M1 + 1 P | 10 |
+| R 2 | Anggrek | Ber | 07:24 | 1 T + 8 K1 + 1 M1 + 1 P | 11 |
+| R 16 | Argo Dwipangga | Ber | 07:53 | 2 K1 LUX 26 + 7 K1 + 1 M1 + 1 P | 11 |
+| R 56 | Sembrani | Ber | 08:21 | 2 K1 LUX 26 + 8 K1 SS + 1 M1 + 1 P | 12 |
+| R 46 | Pandalungan 2 | Ber | 08:41 | 8 K1 SS + 1 M1 + 1 P | 10 |
+| R 126 | Batavia | Ber | 09:12 | 4 K1 + 4 K3 + 1 M1 + 1 P | 10 |
+| R 60 | Manahan | Ber | 10:13 | 1 K1 WIS + 8 K1 SS + 1 M1 + 1 P | 11 |
+| R 18 | Muria | Ber | 16:07 | 9 K1 + 1 M1 + 1 P | 11 |
+| R 76F | Borobudur | Ber | 16:33 | 8 K1 (NG) + 1 M1 + 1 P | 10 |
+| R 52 | Brawijaya | Ber | 16:47 | 8 K1 NI + 1 M1 + 1 P | 10 |
+| R 58 | Sembrani | Ber | 18:10 | 2 K1 LUX 26 + 8 K1 SS + 1 M1 + 1 P | 12 |
+| R 50 | Gajayana | Ber | 18:47 | 1 K1 LUX 26 + 8 K1 + 1 M1 + 1 P | 11 |
+| R 4 | Anggrek | Ber | 19:30 | 1 T + 8 K1 + 1 M1 + 1 P | 11 |
+| R 14 | Argo Lawu | Ber | 20:08 | 2 K1 LUX 26 + 7 K1 + 1 M1 + 1 P | 11 |
+| R 42 | Pandalungan | Ber | 20:38 | 8 K1 SS + 1 M1 + 1 P + 1 B + 1 K1 Prio | 12 |
+| R 34 | Taksaka | Ber | 21:33 | 2 K1 LUX 26 + 8 K1 + 1 M1 + 1 P | 12 |
+| R 62 | Manahan | Ber | 22:11 | 1 K1 WIS + 8 K1 SS + 1 M1 + 1 P | 11 |
+| R 36 | Argo Anjasmoro | Ber | 23:02 | 8 K1 SS + 1 M1 + 1 P | 10 |
+| R 80F | Gajayana Fak | Ber | 23:35 | 8 K1 (NG) + 1 M1 + 1 P | 10 |
