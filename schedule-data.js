@@ -735,8 +735,8 @@ window.JAKK_SCHEDULE = {
     },
     "R 138": {
       "name": "Parahyangan",
-      "formation": "8 K1 SS + 1 M1 + 1 P",
-      "carCount": 10
+      "formation": "8 K1 SS + 1 M1 + 1 P + 1 K1 Prio",
+      "carCount": 11
     },
     "R 2": {
       "name": "Anggrek",

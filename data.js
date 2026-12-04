@@ -487,12 +487,12 @@ const DEFAULT_DATA = [
     "cat": "b",
     "name": "Parahyangan",
     "time": "07:05",
-    "formation": "8 K1 SS + 1 M1 + 1 P",
+    "formation": "8 K1 SS + 1 M1 + 1 P + 1 K1 Prio",
     "action": "Ber",
     "sourceTime": "07:05",
     "sourceDelta": null,
     "scheduleDayOffset": 0,
-    "carCount": 10
+    "carCount": 11
   },
   {
     "id": "L 125-2",
@@ -764,12 +764,12 @@ const DEFAULT_DATA = [
     "cat": "r",
     "name": "Parahyangan",
     "time": "15:40",
-    "formation": "8 K1 SS + 1 M1 + 1 P",
+    "formation": "8 K1 SS + 1 M1 + 1 P + 1 K1 Prio",
     "action": "Dat",
     "sourceTime": "15:40",
     "sourceDelta": null,
     "scheduleDayOffset": 0,
-    "carCount": 10
+    "carCount": 11
   },
   {
     "id": "L 29-2",

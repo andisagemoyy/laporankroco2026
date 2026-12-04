@@ -92,7 +92,7 @@ Jam R berangkat JAKK dan stamformasinya: Jadwal_KA_Jakarta_Kota_GAPEKA_2026_3.pd
 | R 133 | Parahyangan | Dat | 14:08 | 1 K1 LUX 26 + 8 K1 + 1 M1 + 1 P | 11 |
 | R 75F | Borobudur | Dat | 14:21 | 8 K1 (NG) + 1 M1 + 1 P | 10 |
 | R 29 | Taksaka | Dat | 15:23 | 2 K1 LUX 26 + 8 K1 + 1 M1 + 1 P | 12 |
-| R 137 | Parahyangan | Dat | 15:40 | 8 K1 SS + 1 M1 + 1 P | 10 |
+| R 137 | Parahyangan | Dat | 15:40 | 8 K1 SS + 1 M1 + 1 P + 1 K1 Prio | 11 |
 | R 13 | Argo Lawu | Dat | 15:57 | 2 K1 LUX 26 + 7 K1 + 1 M1 + 1 P | 11 |
 | R 55 | Sembrani | Dat | 16:15 | 2 K1 LUX 26 + 8 K1 SS + 1 M1 + 1 P | 12 |
 | R 1 | Anggrek | Dat | 16:40 | 1 T + 8 K1 + 1 M1 + 1 P | 11 |
@@ -116,7 +116,7 @@ Perbedaan nama pada R 13, R 15, dan R 45 mengikuti PDF stamformasi; nama lok pad
 | R 64F | Purwojaya | Ber | 06:25 | 8 K1 NI + 1 M1 + 1 P | 10 |
 | R 32 | Taksaka | Ber | 06:40 | 2 K1 LUX 26 + 8 K1 + 1 M1 + 1 P | 12 |
 | R 20 | Muria | Ber | 06:53 | 9 K1 + 1 M1 + 1 P | 11 |
-| R 138 | Parahyangan | Ber | 07:05 | 8 K1 SS + 1 M1 + 1 P | 10 |
+| R 138 | Parahyangan | Ber | 07:05 | 8 K1 SS + 1 M1 + 1 P + 1 K1 Prio | 11 |
 | R 2 | Anggrek | Ber | 07:24 | 1 T + 8 K1 + 1 M1 + 1 P | 11 |
 | R 16 | Argo Dwipangga | Ber | 07:53 | 2 K1 LUX 26 + 7 K1 + 1 M1 + 1 P | 11 |
 | R 56 | Sembrani | Ber | 08:21 | 2 K1 LUX 26 + 8 K1 SS + 1 M1 + 1 P | 12 |

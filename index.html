@@ -523,12 +523,12 @@ const DEFAULT_DATA = [
     "cat": "b",
     "name": "Parahyangan",
     "time": "07:05",
-    "formation": "8 K1 SS + 1 M1 + 1 P",
+    "formation": "8 K1 SS + 1 M1 + 1 P + 1 K1 Prio",
     "action": "Ber",
     "sourceTime": "07:05",
     "sourceDelta": null,
     "scheduleDayOffset": 0,
-    "carCount": 10
+    "carCount": 11
   },
   {
     "id": "L 125-2",
@@ -800,12 +800,12 @@ const DEFAULT_DATA = [
     "cat": "r",
     "name": "Parahyangan",
     "time": "15:40",
-    "formation": "8 K1 SS + 1 M1 + 1 P",
+    "formation": "8 K1 SS + 1 M1 + 1 P + 1 K1 Prio",
     "action": "Dat",
     "sourceTime": "15:40",
     "sourceDelta": null,
     "scheduleDayOffset": 0,
-    "carCount": 10
+    "carCount": 11
   },
   {
     "id": "L 29-2",
@@ -1269,12 +1269,13 @@ let data=structuredClone(DEFAULT_DATA),history=[],cat='r',view='live',editing=nu
 function validData(a){return Array.isArray(a)&&a.length>0&&new Set(a.map(x=>x?.id?.toUpperCase())).size===a.length&&a.every(x=>x&&typeof x.id==='string'&&/^[A-Z0-9/ -]{1,50}$/i.test(x.id)&&x.id.trim()&&['r','b','d','m'].includes(x.cat)&&typeof x.name==='string'&&x.name.trim()&&typeof x.formation==='string'&&/^([01]\d|2[0-3]):[0-5]\d$/.test(x.time)&&['Dat','Ber'].includes(x.action)&&(x.hidden===undefined||typeof x.hidden==='boolean'))}
 function validHistory(a,schedules=data){return Array.isArray(a)&&a.every(x=>x&&typeof x.uid==='string'&&typeof x.report==='string'&&['r','b','d','m'].includes(x.cat)&&typeof x.id==='string'&&typeof x.schedule==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(x.day)&&Number.isFinite(new Date(x.actual).getTime()))}
 function migrate2(){let ids=new Set(data.map(d=>d.id.toUpperCase()));DEFAULT_DATA.filter(d=>d.cat==='b'&&!ids.has(d.id.toUpperCase())).forEach(d=>data.push(structuredClone(d)));let r41=data.find(d=>d.id==='R 41');if(r41&&r41.formation==='8 K1 SS + 1 M1 + 1 P + 1 B/BP'){r41.formation='8 K1 SS + 1 M1 + 1 P + 1 B + 1 K1 Prio';r41.carCount=12}setTimeout(persist,0)}
-try{const saved=JSON.parse(localStorage.getItem(KEY));if(saved&&validData(saved.data)&&validHistory(saved.history,saved.data)){data=saved.data;history=saved.history;if(!(saved.version>=2))migrate2()}}catch(e){setTimeout(()=>toast('Penyimpanan tidak tersedia atau data tidak terbaca. Unduh cadangan.'),500)}
+function migrate3(){[['R 137','8 K1 SS + 1 M1 + 1 P'],['R 138','8 K1 SS + 1 M1 + 1 P']].forEach(([id,old])=>{let d=data.find(x=>x.id===id),n=DEFAULT_DATA.find(x=>x.id===id);if(d&&n&&d.formation===old){d.formation=n.formation;d.carCount=n.carCount}});setTimeout(persist,0)}
+try{const saved=JSON.parse(localStorage.getItem(KEY));if(saved&&validData(saved.data)&&validHistory(saved.history,saved.data)){data=saved.data;history=saved.history;if(!(saved.version>=2))migrate2();if(!(saved.version>=3))migrate3()}}catch(e){setTimeout(()=>toast('Penyimpanan tidak tersedia atau data tidak terbaca. Unduh cadangan.'),500)}
 function rekapWindow(){let f=$('#r2from').value||'00:00',u=$('#r2to').value||'23:59',now=new Date(),d0=new Date(now),d1=new Date(now);if(f>u){if(hhmm(now)>=f)d1.setDate(d1.getDate()+1);else d0.setDate(d0.getDate()-1)}return [new Date(dateKey(d0)+'T'+f+':00'),new Date(dateKey(d1)+'T'+u+':59')]}
 function rangeLabel(){let f=$('#r2from').value,u=$('#r2to').value;return f||u?` (${f||'00:00'}–${u||'23:59'})`:''}
 function cleanSF(s){return typeof s==='string'?s.replace(/ ?SS\(NG\)/g,'').replace(/ {2,}/g,' ').trim():s}
 function cleanAll(){let n=0;data.forEach(d=>{let f=cleanSF(d.formation);if(f!==d.formation){d.formation=f;n++}});history.forEach(h=>{let f=cleanSF(h.formation),rp=h.report.replace(/ ?SS\(NG\)/g,'');if(f!==h.formation||rp!==h.report){h.formation=f;h.report=rp;n++}});return n}
-function persist(){try{localStorage.setItem(KEY,JSON.stringify({version:2,data,history}));return true}catch(e){toast('Gagal menyimpan di browser. Segera unduh cadangan.');return false}}
+function persist(){try{localStorage.setItem(KEY,JSON.stringify({version:3,data,history}));return true}catch(e){toast('Gagal menyimpan di browser. Segera unduh cadangan.');return false}}
 if(cleanAll())persist();
 function toast(s){$('#toast').textContent=s;$('#toast').style.display='block';clearTimeout(toast.timer);toast.timer=setTimeout(()=>$('#toast').style.display='none',4500)}
 function scheduled(d,day){return new Date(day+'T'+d.time+':00')}
