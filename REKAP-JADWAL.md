@@ -123,6 +123,7 @@ Perbedaan nama pada R 13, R 15, dan R 45 mengikuti PDF stamformasi; nama lok pad
 | R 46 | Pandalungan 2 | Ber | 08:41 | 8 K1 SS + 1 M1 + 1 P | 10 |
 | R 126 | Batavia | Ber | 09:12 | 4 K1 + 4 K3 + 1 M1 + 1 P | 10 |
 | R 60 | Manahan | Ber | 10:13 | 1 K1 PANO + 8 K1 SS + 1 M1 + 1 P | 11 |
+| R 7002 | Sembrani Tambahan | Ber | 13:51 | 2 K1 SS NG + 6 K3 SS NG + 1 M1 + 1 P | 10 |
 | R 18 | Muria | Ber | 16:07 | 9 K1 + 1 M1 + 1 P | 11 |
 | R 76F | Borobudur | Ber | 16:33 | 8 K1 (NG) + 1 M1 + 1 P | 10 |
 | R 52 | Brawijaya | Ber | 16:47 | 8 K1 NI + 1 M1 + 1 P | 10 |
@@ -133,6 +134,7 @@ Perbedaan nama pada R 13, R 15, dan R 45 mengikuti PDF stamformasi; nama lok pad
 | R 42 | Pandalungan | Ber | 20:38 | 8 K1 SS + 1 M1 + 1 P + 1 B + 1 K1 Prio | 12 |
 | R 34 | Taksaka | Ber | 21:33 | 2 K1 LUX 26 + 8 K1 + 1 M1 + 1 P | 12 |
 | R 62 | Manahan | Ber | 22:11 | 1 K1 PANO + 8 K1 SS + 1 M1 + 1 P | 11 |
+| R 7006 | KA Tambahan | Ber | 22:29 | 1 K1 Prio + 8 K1 (NG) + 1 M1 + 1 P | 11 |
 | R 36 | Argo Anjasmoro | Ber | 23:02 | 8 K1 SS + 1 M1 + 1 P | 10 |
 | R 80F | Gajayana Fak | Ber | 23:35 | 8 K1 (NG) + 1 M1 + 1 P | 10 |
 
@@ -152,3 +154,18 @@ Sumber: PANTAUAN STAMFORMASI & KA JALAN DAOP 1 JAKARTA, 21 Desember 2026. Tabel 
 | R 76F | Borobudur | Ber | 16:33 | 4 K1 NG + 4 K3 SS + 1 M1 + 1 P | 10 | 8 K1 (NG) + 1 M1 + 1 P (10) | Nataru · JOP/163 |
 | R 52 | Brawijaya | Ber | 16:47 | 9 K1 NI + 1 M1 + 1 P | 11 | 8 K1 NI + 1 M1 + 1 P (10) | Nataru |
 | R 80F | Gajayana Fak | Ber | 23:35 | 2 K1 SS NG + 6 K3 SS NG + 1 M1 + 1 P | 10 | 8 K1 (NG) + 1 M1 + 1 P (10) | Nataru · JOP/163 |
+
+## KA TAMBAHAN NATARU
+
+Sumber jam: lembar KAJJ NATARU 2026-2027. Lok L 7001-2 tercatat 15:11 di lembar, lebih awal dari R 7001 datang 15:16.
+
+| Nomor | Nama KA | Gerak | Jam | Stamformasi | Jumlah kereta |
+|---|---|---|---|---|---:|
+| R 7002 | Sembrani Tambahan | Ber | 13:51 | 2 K1 SS NG + 6 K3 SS NG + 1 M1 + 1 P | 10 |
+| R 7006 | KA Tambahan | Ber | 22:29 | 1 K1 Prio + 8 K1 (NG) + 1 M1 + 1 P | 11 |
+| L 7002-1 | Sembrani Tambahan | Dat | 13:13 | — | — |
+| L 7006-1 | KA Tambahan | Dat | 21:42 | — | — |
+| L 7001-2 | Sembrani Tambahan | Ber | 15:11 | — | — |
+| L 7005-2 | KA Tambahan | Ber | 18:00 | — | — |
+| R 7001 | Sembrani Tambahan | Dat | 15:16 | 2 K1 SS NG + 6 K3 SS NG + 1 M1 + 1 P | 10 |
+| R 7005 | KA Tambahan | Dat | 17:35 | 1 K1 Prio + 8 K1 (NG) + 1 M1 + 1 P | 11 |
