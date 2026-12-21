@@ -113,7 +113,7 @@ const DEFAULT_DATA = [
     "cat": "r",
     "name": "Pangandaran",
     "time": "01:33",
-    "formation": "1 K1 WIS + 3 K1 SS + 4 K3 SS + 1 M1 + 1 P",
+    "formation": "1 K1 PANO + 3 K1 SS + 4 K3 SS + 1 M1 + 1 P",
     "action": "Dat",
     "sourceTime": "01:33",
     "sourceDelta": null,
@@ -291,7 +291,7 @@ const DEFAULT_DATA = [
     "cat": "b",
     "name": "Papandayan",
     "time": "05:07",
-    "formation": "1 K1 WIS + 3 K1 SS + 4 K3 SS + 1 M1 + 1 P",
+    "formation": "1 K1 PANO + 3 K1 SS + 4 K3 SS + 1 M1 + 1 P",
     "action": "Ber",
     "sourceTime": "05:07",
     "sourceDelta": null,
@@ -1299,7 +1299,7 @@ let data=structuredClone(DEFAULT_DATA),history=[],cat='r',view='live',editing=nu
 function validData(a){return Array.isArray(a)&&a.length>0&&new Set(a.map(x=>x?.id?.toUpperCase())).size===a.length&&a.every(x=>x&&typeof x.id==='string'&&/^[A-Z0-9/ -]{1,50}$/i.test(x.id)&&x.id.trim()&&['r','b','d','m'].includes(x.cat)&&typeof x.name==='string'&&x.name.trim()&&typeof x.formation==='string'&&/^([01]\d|2[0-3]):[0-5]\d$/.test(x.time)&&['Dat','Ber'].includes(x.action)&&(x.hidden===undefined||typeof x.hidden==='boolean'))}
 function validHistory(a,schedules=data){return Array.isArray(a)&&a.every(x=>x&&typeof x.uid==='string'&&typeof x.report==='string'&&['r','b','d','m'].includes(x.cat)&&typeof x.id==='string'&&typeof x.schedule==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(x.day)&&Number.isFinite(new Date(x.actual).getTime()))}
 function migrate2(){let ids=new Set(data.map(d=>d.id.toUpperCase()));DEFAULT_DATA.filter(d=>d.cat==='b'&&!ids.has(d.id.toUpperCase())).forEach(d=>data.push(structuredClone(d)));let r41=data.find(d=>d.id==='R 41');if(r41&&r41.formation==='8 K1 SS + 1 M1 + 1 P + 1 B/BP'){r41.formation='8 K1 SS + 1 M1 + 1 P + 1 B + 1 K1 Prio';r41.carCount=12}setTimeout(persist,0)}
-function migrate5(){['R 59','R 60','R 61','R 62'].forEach(id=>{let d=data.find(x=>x.id===id);if(d&&d.formation==='1 K1 WIS + 8 K1 SS + 1 M1 + 1 P')d.formation='1 K1 PANO + 8 K1 SS + 1 M1 + 1 P'});setTimeout(persist,0)}
+function migrate5(){['R 59','R 60','R 61','R 62','R 127','R 130'].forEach(id=>{let d=data.find(x=>x.id===id);if(d&&/^1 K1 WIS \+ (8 K1 SS|3 K1 SS \+ 4 K3 SS) \+ 1 M1 \+ 1 P$/.test(d.formation))d.formation=d.formation.replace('1 K1 WIS','1 K1 PANO')});setTimeout(persist,0)}
 function migrate4(){DEFAULT_DATA.filter(n=>n.posko).forEach(n=>{let d=data.find(x=>x.id===n.id);if(!d)return;if(cleanSF(d.formation)===cleanSF(n.normalFormation)||d.formation===n.formation){d.formation=n.formation;d.carCount=n.carCount;d.normalFormation=n.normalFormation;d.normalCarCount=n.normalCarCount;d.posko=n.posko}});setTimeout(persist,0)}
 function migrate3(){[['R 137','8 K1 SS + 1 M1 + 1 P'],['R 138','8 K1 SS + 1 M1 + 1 P']].forEach(([id,old])=>{let d=data.find(x=>x.id===id),n=DEFAULT_DATA.find(x=>x.id===id);if(d&&n&&d.formation===old){d.formation=n.formation;d.carCount=n.carCount}});setTimeout(persist,0)}
 try{const saved=JSON.parse(localStorage.getItem(KEY));if(saved&&validData(saved.data)&&validHistory(saved.history,saved.data)){data=saved.data;history=saved.history;if(!(saved.version>=2))migrate2();if(!(saved.version>=3))migrate3();if(!(saved.version>=4))migrate4();if(!(saved.version>=5))migrate5()}}catch(e){setTimeout(()=>toast('Penyimpanan tidak tersedia atau data tidak terbaca. Unduh cadangan.'),500)}

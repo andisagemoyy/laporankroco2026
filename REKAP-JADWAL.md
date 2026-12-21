@@ -76,7 +76,7 @@ Jam R berangkat JAKK dan stamformasinya: Jadwal_KA_Jakarta_Kota_GAPEKA_2026_3.pd
 |---|---|---|---|---|---:|
 | R 53 | Brawijaya | Dat | 00:19 | 8 K1 NI + 1 M1 + 1 P | 10 |
 | R 25 | Muria | Dat | 01:01 | 9 K1 NI + 1 M1 + 1 P | 11 |
-| R 127 | Pangandaran | Dat | 01:33 | 1 K1 WIS + 3 K1 SS + 4 K3 SS + 1 M1 + 1 P | 10 |
+| R 127 | Pangandaran | Dat | 01:33 | 1 K1 PANO + 3 K1 SS + 4 K3 SS + 1 M1 + 1 P | 10 |
 | R 71F | Purwojaya | Dat | 02:59 | 8 K1 NI + 1 M1 + 1 P | 10 |
 | R 49 | Gajayana | Dat | 03:47 | 1 K1 LUX 26 + 8 K1 + 1 M1 + 1 P | 11 |
 | R 15 | Argo Dwipangga | Dat | 03:57 | 2 K1 LUX 26 + 7 K1 + 1 M1 + 1 P | 11 |
@@ -110,7 +110,7 @@ Perbedaan nama pada R 13, R 15, dan R 45 mengikuti PDF stamformasi; nama lok pad
 | Nomor | Nama KA | Gerak | Jam | Stamformasi | Jumlah kereta |
 |---|---|---|---|---|---:|
 | R 54 | Brawijaya | Ber | 04:56 | 8 K1 NI + 1 M1 + 1 P | 10 |
-| R 130 | Papandayan | Ber | 05:07 | 1 K1 WIS + 3 K1 SS + 4 K3 SS + 1 M1 + 1 P | 10 |
+| R 130 | Papandayan | Ber | 05:07 | 1 K1 PANO + 3 K1 SS + 4 K3 SS + 1 M1 + 1 P | 10 |
 | R 26 | Muria | Ber | 05:49 | 9 K1 NI + 1 M1 + 1 P | 11 |
 | R 132 | Parahyangan | Ber | 06:05 | 1 K1 LUX 26 + 8 K1 + 1 M1 + 1 P | 11 |
 | R 64F | Purwojaya | Ber | 06:25 | 8 K1 NI + 1 M1 + 1 P | 10 |
