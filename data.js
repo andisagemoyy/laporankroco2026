@@ -709,6 +709,31 @@ const DEFAULT_DATA = [
     "scheduleDayOffset": 0
   },
   {
+    "id": "L 7002-1",
+    "cat": "d",
+    "name": "Sembrani Tambahan",
+    "time": "13:13",
+    "formation": "",
+    "action": "Dat",
+    "sourceTime": "13:13",
+    "sourceDelta": null,
+    "scheduleDayOffset": 0,
+    "posko": "KA tambahan Nataru"
+  },
+  {
+    "id": "R 7002",
+    "cat": "b",
+    "name": "Sembrani Tambahan",
+    "time": "13:51",
+    "formation": "2 K1 SS NG + 6 K3 SS NG + 1 M1 + 1 P",
+    "action": "Ber",
+    "sourceTime": "13:51",
+    "sourceDelta": null,
+    "scheduleDayOffset": 0,
+    "posko": "KA tambahan Nataru",
+    "carCount": 10
+  },
+  {
     "id": "R 133",
     "cat": "r",
     "name": "Parahyangan",
@@ -758,6 +783,18 @@ const DEFAULT_DATA = [
     "scheduleDayOffset": 0
   },
   {
+    "id": "L 7001-2",
+    "cat": "m",
+    "name": "Sembrani Tambahan",
+    "time": "15:11",
+    "formation": "",
+    "action": "Ber",
+    "sourceTime": "15:11",
+    "sourceDelta": null,
+    "scheduleDayOffset": 0,
+    "posko": "KA tambahan Nataru"
+  },
+  {
     "id": "L 18-1",
     "cat": "d",
     "name": "Muria",
@@ -767,6 +804,19 @@ const DEFAULT_DATA = [
     "sourceTime": "15:14",
     "sourceDelta": null,
     "scheduleDayOffset": 0
+  },
+  {
+    "id": "R 7001",
+    "cat": "r",
+    "name": "Sembrani Tambahan",
+    "time": "15:16",
+    "formation": "2 K1 SS NG + 6 K3 SS NG + 1 M1 + 1 P",
+    "action": "Dat",
+    "sourceTime": "15:16",
+    "sourceDelta": null,
+    "scheduleDayOffset": 0,
+    "posko": "KA tambahan Nataru",
+    "carCount": 10
   },
   {
     "id": "R 29",
@@ -959,6 +1009,19 @@ const DEFAULT_DATA = [
     "scheduleDayOffset": 0
   },
   {
+    "id": "R 7005",
+    "cat": "r",
+    "name": "KA Tambahan",
+    "time": "17:35",
+    "formation": "1 K1 Prio + 8 K1 (NG) + 1 M1 + 1 P",
+    "action": "Dat",
+    "sourceTime": "17:35",
+    "sourceDelta": null,
+    "scheduleDayOffset": 0,
+    "posko": "KA tambahan Nataru",
+    "carCount": 11
+  },
+  {
     "id": "L 50-1",
     "cat": "d",
     "name": "Gajayana",
@@ -968,6 +1031,18 @@ const DEFAULT_DATA = [
     "sourceTime": "17:50",
     "sourceDelta": null,
     "scheduleDayOffset": 0
+  },
+  {
+    "id": "L 7005-2",
+    "cat": "m",
+    "name": "KA Tambahan",
+    "time": "18:00",
+    "formation": "",
+    "action": "Ber",
+    "sourceTime": "18:00",
+    "sourceDelta": null,
+    "scheduleDayOffset": 0,
+    "posko": "KA tambahan Nataru"
   },
   {
     "id": "R 58",
@@ -1155,6 +1230,18 @@ const DEFAULT_DATA = [
     "carCount": 12
   },
   {
+    "id": "L 7006-1",
+    "cat": "d",
+    "name": "KA Tambahan",
+    "time": "21:42",
+    "formation": "",
+    "action": "Dat",
+    "sourceTime": "21:42",
+    "sourceDelta": null,
+    "scheduleDayOffset": 0,
+    "posko": "KA tambahan Nataru"
+  },
+  {
     "id": "L 45-2",
     "cat": "m",
     "name": "Pandalungan 2",
@@ -1199,6 +1286,19 @@ const DEFAULT_DATA = [
     "sourceDelta": null,
     "scheduleDayOffset": 0,
     "carCount": 12
+  },
+  {
+    "id": "R 7006",
+    "cat": "b",
+    "name": "KA Tambahan",
+    "time": "22:29",
+    "formation": "1 K1 Prio + 8 K1 (NG) + 1 M1 + 1 P",
+    "action": "Ber",
+    "sourceTime": "22:29",
+    "sourceDelta": null,
+    "scheduleDayOffset": 0,
+    "posko": "KA tambahan Nataru",
+    "carCount": 11
   },
   {
     "id": "L 80F-1",
