@@ -6,12 +6,15 @@ const DEFAULT_DATA = [
     "cat": "r",
     "name": "Brawijaya",
     "time": "00:19",
-    "formation": "8 K1 NI + 1 M1 + 1 P",
+    "formation": "9 K1 NI + 1 M1 + 1 P",
     "action": "Dat",
     "sourceTime": "00:19",
     "sourceDelta": null,
     "scheduleDayOffset": 0,
-    "carCount": 10
+    "carCount": 11,
+    "normalFormation": "8 K1 NI + 1 M1 + 1 P",
+    "normalCarCount": 10,
+    "posko": "Nataru"
   },
   {
     "id": "LL 108",
@@ -97,12 +100,15 @@ const DEFAULT_DATA = [
     "cat": "r",
     "name": "Purwojaya",
     "time": "02:59",
-    "formation": "8 K1 NI + 1 M1 + 1 P",
+    "formation": "10 K1 NI + 1 M1 + 1 P",
     "action": "Dat",
     "sourceTime": "02:59",
     "sourceDelta": null,
     "scheduleDayOffset": 0,
-    "carCount": 10
+    "carCount": 12,
+    "normalFormation": "8 K1 NI + 1 M1 + 1 P",
+    "normalCarCount": 10,
+    "posko": "Nataru · JOP/163"
   },
   {
     "id": "L 71F-2",
@@ -223,12 +229,15 @@ const DEFAULT_DATA = [
     "cat": "b",
     "name": "Brawijaya",
     "time": "04:56",
-    "formation": "8 K1 NI + 1 M1 + 1 P",
+    "formation": "9 K1 NI + 1 M1 + 1 P",
     "action": "Ber",
     "sourceTime": "04:56",
     "sourceDelta": null,
     "scheduleDayOffset": 0,
-    "carCount": 10
+    "carCount": 11,
+    "normalFormation": "8 K1 NI + 1 M1 + 1 P",
+    "normalCarCount": 10,
+    "posko": "Nataru"
   },
   {
     "id": "L 26-1",
@@ -383,12 +392,15 @@ const DEFAULT_DATA = [
     "cat": "b",
     "name": "Purwojaya",
     "time": "06:25",
-    "formation": "8 K1 NI + 1 M1 + 1 P",
+    "formation": "10 K1 NI + 1 M1 + 1 P",
     "action": "Ber",
     "sourceTime": "06:25",
     "sourceDelta": null,
     "scheduleDayOffset": 0,
-    "carCount": 10
+    "carCount": 12,
+    "normalFormation": "8 K1 NI + 1 M1 + 1 P",
+    "normalCarCount": 10,
+    "posko": "Nataru · JOP/163"
   },
   {
     "id": "R 125",
@@ -614,24 +626,30 @@ const DEFAULT_DATA = [
     "cat": "r",
     "name": "Gajayana Fak",
     "time": "09:35",
-    "formation": "8 K1 (NG) + 1 M1 + 1 P",
+    "formation": "2 K1 SS NG + 6 K3 SS NG + 1 M1 + 1 P",
     "action": "Dat",
     "sourceTime": "09:35",
     "sourceDelta": null,
     "scheduleDayOffset": 0,
-    "carCount": 10
+    "carCount": 10,
+    "normalFormation": "8 K1 (NG) + 1 M1 + 1 P",
+    "normalCarCount": 10,
+    "posko": "Nataru · JOP/163"
   },
   {
     "id": "R 51",
     "cat": "r",
     "name": "Brawijaya",
     "time": "09:47",
-    "formation": "8 K1 NI + 1 M1 + 1 P",
+    "formation": "9 K1 NI + 1 M1 + 1 P",
     "action": "Dat",
     "sourceTime": "09:47",
     "sourceDelta": null,
     "scheduleDayOffset": 0,
-    "carCount": 10
+    "carCount": 11,
+    "normalFormation": "8 K1 NI + 1 M1 + 1 P",
+    "normalCarCount": 10,
+    "posko": "Nataru"
   },
   {
     "id": "L 79F-2",
@@ -707,12 +725,15 @@ const DEFAULT_DATA = [
     "cat": "r",
     "name": "Borobudur",
     "time": "14:21",
-    "formation": "8 K1 (NG) + 1 M1 + 1 P",
+    "formation": "4 K1 NG + 4 K3 SS + 1 M1 + 1 P",
     "action": "Dat",
     "sourceTime": "14:21",
     "sourceDelta": null,
     "scheduleDayOffset": 0,
-    "carCount": 10
+    "carCount": 10,
+    "normalFormation": "8 K1 (NG) + 1 M1 + 1 P",
+    "normalCarCount": 10,
+    "posko": "Nataru · JOP/163"
   },
   {
     "id": "L 133-2",
@@ -867,12 +888,15 @@ const DEFAULT_DATA = [
     "cat": "b",
     "name": "Borobudur",
     "time": "16:33",
-    "formation": "8 K1 (NG) + 1 M1 + 1 P",
+    "formation": "4 K1 NG + 4 K3 SS + 1 M1 + 1 P",
     "action": "Ber",
     "sourceTime": "16:33",
     "sourceDelta": null,
     "scheduleDayOffset": 0,
-    "carCount": 10
+    "carCount": 10,
+    "normalFormation": "8 K1 (NG) + 1 M1 + 1 P",
+    "normalCarCount": 10,
+    "posko": "Nataru · JOP/163"
   },
   {
     "id": "R 1",
@@ -902,12 +926,15 @@ const DEFAULT_DATA = [
     "cat": "b",
     "name": "Brawijaya",
     "time": "16:47",
-    "formation": "8 K1 NI + 1 M1 + 1 P",
+    "formation": "9 K1 NI + 1 M1 + 1 P",
     "action": "Ber",
     "sourceTime": "16:47",
     "sourceDelta": null,
     "scheduleDayOffset": 0,
-    "carCount": 10
+    "carCount": 11,
+    "normalFormation": "8 K1 NI + 1 M1 + 1 P",
+    "normalCarCount": 10,
+    "posko": "Nataru"
   },
   {
     "id": "L 58-1",
@@ -1212,11 +1239,14 @@ const DEFAULT_DATA = [
     "cat": "b",
     "name": "Gajayana Fak",
     "time": "23:35",
-    "formation": "8 K1 (NG) + 1 M1 + 1 P",
+    "formation": "2 K1 SS NG + 6 K3 SS NG + 1 M1 + 1 P",
     "action": "Ber",
     "sourceTime": "23:35",
     "sourceDelta": null,
     "scheduleDayOffset": 0,
-    "carCount": 10
+    "carCount": 10,
+    "normalFormation": "8 K1 (NG) + 1 M1 + 1 P",
+    "normalCarCount": 10,
+    "posko": "Nataru · JOP/163"
   }
 ];

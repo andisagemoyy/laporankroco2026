@@ -135,3 +135,20 @@ Perbedaan nama pada R 13, R 15, dan R 45 mengikuti PDF stamformasi; nama lok pad
 | R 62 | Manahan | Ber | 22:11 | 1 K1 WIS + 8 K1 SS + 1 M1 + 1 P | 11 |
 | R 36 | Argo Anjasmoro | Ber | 23:02 | 8 K1 SS + 1 M1 + 1 P | 10 |
 | R 80F | Gajayana Fak | Ber | 23:35 | 8 K1 (NG) + 1 M1 + 1 P | 10 |
+
+## POSKO NATARU — stamformasi realisasi (stabling DAO)
+
+Sumber: PANTAUAN STAMFORMASI & KA JALAN DAOP 1 JAKARTA, 21 Desember 2026. Tabel di atas tetap stamformasi normal GAPEKA. Selama posko, aplikasi memakai stamformasi Nataru di bawah ini; R 138 dan R 42 tidak berubah (susunan realisasi sama dengan normal).
+
+| Nomor | Nama KA | Gerak | Jam | Stamformasi Nataru | Jumlah kereta | Normal | Ket |
+|---|---|---|---|---|---:|---|---|
+| R 53 | Brawijaya | Dat | 00:19 | 9 K1 NI + 1 M1 + 1 P | 11 | 8 K1 NI + 1 M1 + 1 P (10) | Nataru |
+| R 71F | Purwojaya | Dat | 02:59 | 10 K1 NI + 1 M1 + 1 P | 12 | 8 K1 NI + 1 M1 + 1 P (10) | Nataru · JOP/163 |
+| R 54 | Brawijaya | Ber | 04:56 | 9 K1 NI + 1 M1 + 1 P | 11 | 8 K1 NI + 1 M1 + 1 P (10) | Nataru |
+| R 64F | Purwojaya | Ber | 06:25 | 10 K1 NI + 1 M1 + 1 P | 12 | 8 K1 NI + 1 M1 + 1 P (10) | Nataru · JOP/163 |
+| R 79F | Gajayana Fak | Dat | 09:35 | 2 K1 SS NG + 6 K3 SS NG + 1 M1 + 1 P | 10 | 8 K1 (NG) + 1 M1 + 1 P (10) | Nataru · JOP/163 |
+| R 51 | Brawijaya | Dat | 09:47 | 9 K1 NI + 1 M1 + 1 P | 11 | 8 K1 NI + 1 M1 + 1 P (10) | Nataru |
+| R 75F | Borobudur | Dat | 14:21 | 4 K1 NG + 4 K3 SS + 1 M1 + 1 P | 10 | 8 K1 (NG) + 1 M1 + 1 P (10) | Nataru · JOP/163 |
+| R 76F | Borobudur | Ber | 16:33 | 4 K1 NG + 4 K3 SS + 1 M1 + 1 P | 10 | 8 K1 (NG) + 1 M1 + 1 P (10) | Nataru · JOP/163 |
+| R 52 | Brawijaya | Ber | 16:47 | 9 K1 NI + 1 M1 + 1 P | 11 | 8 K1 NI + 1 M1 + 1 P (10) | Nataru |
+| R 80F | Gajayana Fak | Ber | 23:35 | 2 K1 SS NG + 6 K3 SS NG + 1 M1 + 1 P | 10 | 8 K1 (NG) + 1 M1 + 1 P (10) | Nataru · JOP/163 |
