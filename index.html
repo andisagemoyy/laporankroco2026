@@ -512,7 +512,7 @@ const DEFAULT_DATA = [
     "cat": "r",
     "name": "Manahan",
     "time": "06:56",
-    "formation": "1 K1 WIS + 8 K1 SS + 1 M1 + 1 P",
+    "formation": "1 K1 PANO + 8 K1 SS + 1 M1 + 1 P",
     "action": "Dat",
     "sourceTime": "06:56",
     "sourceDelta": null,
@@ -714,7 +714,7 @@ const DEFAULT_DATA = [
     "cat": "b",
     "name": "Manahan",
     "time": "10:13",
-    "formation": "1 K1 WIS + 8 K1 SS + 1 M1 + 1 P",
+    "formation": "1 K1 PANO + 8 K1 SS + 1 M1 + 1 P",
     "action": "Ber",
     "sourceTime": "10:13",
     "sourceDelta": null,
@@ -1033,7 +1033,7 @@ const DEFAULT_DATA = [
     "cat": "r",
     "name": "Manahan",
     "time": "18:28",
-    "formation": "1 K1 WIS + 8 K1 SS + 1 M1 + 1 P",
+    "formation": "1 K1 PANO + 8 K1 SS + 1 M1 + 1 P",
     "action": "Dat",
     "sourceTime": "18:28",
     "sourceDelta": null,
@@ -1206,7 +1206,7 @@ const DEFAULT_DATA = [
     "cat": "b",
     "name": "Manahan",
     "time": "22:11",
-    "formation": "1 K1 WIS + 8 K1 SS + 1 M1 + 1 P",
+    "formation": "1 K1 PANO + 8 K1 SS + 1 M1 + 1 P",
     "action": "Ber",
     "sourceTime": "22:11",
     "sourceDelta": null,
@@ -1299,14 +1299,15 @@ let data=structuredClone(DEFAULT_DATA),history=[],cat='r',view='live',editing=nu
 function validData(a){return Array.isArray(a)&&a.length>0&&new Set(a.map(x=>x?.id?.toUpperCase())).size===a.length&&a.every(x=>x&&typeof x.id==='string'&&/^[A-Z0-9/ -]{1,50}$/i.test(x.id)&&x.id.trim()&&['r','b','d','m'].includes(x.cat)&&typeof x.name==='string'&&x.name.trim()&&typeof x.formation==='string'&&/^([01]\d|2[0-3]):[0-5]\d$/.test(x.time)&&['Dat','Ber'].includes(x.action)&&(x.hidden===undefined||typeof x.hidden==='boolean'))}
 function validHistory(a,schedules=data){return Array.isArray(a)&&a.every(x=>x&&typeof x.uid==='string'&&typeof x.report==='string'&&['r','b','d','m'].includes(x.cat)&&typeof x.id==='string'&&typeof x.schedule==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(x.day)&&Number.isFinite(new Date(x.actual).getTime()))}
 function migrate2(){let ids=new Set(data.map(d=>d.id.toUpperCase()));DEFAULT_DATA.filter(d=>d.cat==='b'&&!ids.has(d.id.toUpperCase())).forEach(d=>data.push(structuredClone(d)));let r41=data.find(d=>d.id==='R 41');if(r41&&r41.formation==='8 K1 SS + 1 M1 + 1 P + 1 B/BP'){r41.formation='8 K1 SS + 1 M1 + 1 P + 1 B + 1 K1 Prio';r41.carCount=12}setTimeout(persist,0)}
+function migrate5(){['R 59','R 60','R 61','R 62'].forEach(id=>{let d=data.find(x=>x.id===id);if(d&&d.formation==='1 K1 WIS + 8 K1 SS + 1 M1 + 1 P')d.formation='1 K1 PANO + 8 K1 SS + 1 M1 + 1 P'});setTimeout(persist,0)}
 function migrate4(){DEFAULT_DATA.filter(n=>n.posko).forEach(n=>{let d=data.find(x=>x.id===n.id);if(!d)return;if(cleanSF(d.formation)===cleanSF(n.normalFormation)||d.formation===n.formation){d.formation=n.formation;d.carCount=n.carCount;d.normalFormation=n.normalFormation;d.normalCarCount=n.normalCarCount;d.posko=n.posko}});setTimeout(persist,0)}
 function migrate3(){[['R 137','8 K1 SS + 1 M1 + 1 P'],['R 138','8 K1 SS + 1 M1 + 1 P']].forEach(([id,old])=>{let d=data.find(x=>x.id===id),n=DEFAULT_DATA.find(x=>x.id===id);if(d&&n&&d.formation===old){d.formation=n.formation;d.carCount=n.carCount}});setTimeout(persist,0)}
-try{const saved=JSON.parse(localStorage.getItem(KEY));if(saved&&validData(saved.data)&&validHistory(saved.history,saved.data)){data=saved.data;history=saved.history;if(!(saved.version>=2))migrate2();if(!(saved.version>=3))migrate3();if(!(saved.version>=4))migrate4()}}catch(e){setTimeout(()=>toast('Penyimpanan tidak tersedia atau data tidak terbaca. Unduh cadangan.'),500)}
+try{const saved=JSON.parse(localStorage.getItem(KEY));if(saved&&validData(saved.data)&&validHistory(saved.history,saved.data)){data=saved.data;history=saved.history;if(!(saved.version>=2))migrate2();if(!(saved.version>=3))migrate3();if(!(saved.version>=4))migrate4();if(!(saved.version>=5))migrate5()}}catch(e){setTimeout(()=>toast('Penyimpanan tidak tersedia atau data tidak terbaca. Unduh cadangan.'),500)}
 function rekapWindow(){let f=$('#r2from').value||'00:00',u=$('#r2to').value||'23:59',now=new Date(),d0=new Date(now),d1=new Date(now);if(f>u){if(hhmm(now)>=f)d1.setDate(d1.getDate()+1);else d0.setDate(d0.getDate()-1)}return [new Date(dateKey(d0)+'T'+f+':00'),new Date(dateKey(d1)+'T'+u+':59')]}
 function rangeLabel(){let f=$('#r2from').value,u=$('#r2to').value;return f||u?` (${f||'00:00'}–${u||'23:59'})`:''}
 function cleanSF(s){return typeof s==='string'?s.replace(/ ?SS\(NG\)/g,'').replace(/ {2,}/g,' ').trim():s}
 function cleanAll(){let n=0;data.forEach(d=>{let f=cleanSF(d.formation);if(f!==d.formation){d.formation=f;n++}});history.forEach(h=>{let f=cleanSF(h.formation),rp=h.report.replace(/ ?SS\(NG\)/g,'');if(f!==h.formation||rp!==h.report){h.formation=f;h.report=rp;n++}});return n}
-function persist(){try{localStorage.setItem(KEY,JSON.stringify({version:4,data,history}));return true}catch(e){toast('Gagal menyimpan di browser. Segera unduh cadangan.');return false}}
+function persist(){try{localStorage.setItem(KEY,JSON.stringify({version:5,data,history}));return true}catch(e){toast('Gagal menyimpan di browser. Segera unduh cadangan.');return false}}
 if(cleanAll())persist();
 function toast(s){$('#toast').textContent=s;$('#toast').style.display='block';clearTimeout(toast.timer);toast.timer=setTimeout(()=>$('#toast').style.display='none',4500)}
 function scheduled(d,day){return new Date(day+'T'+d.time+':00')}
@@ -1346,7 +1347,7 @@ function refresh(){view='live';$('#search').value='';$('#all').checked=false;$('
 $('#refresh').onclick=refresh;$('#search').oninput=render;$('#all').onchange=render;$('#scope').onchange=render;$('#oldHistory').onchange=render;$('#r2from').onchange=$('#r2to').onchange=()=>{let f=$('#r2from').value,u=$('#r2to').value;$('#r2note').textContent=f&&u&&f>u?'Melewati tengah malam: '+(hhmm(new Date())>=f?'malam ini s.d. besok '+u:'kemarin '+f+' s.d. hari ini '+u):'';render()};$('#r2reset').onclick=()=>{$('#r2from').value='';$('#r2to').value='';$('#r2note').textContent='';render()};
 $('#close').onclick=$('#cancel').onclick=()=>$('#modal').close();$('#closeReport').onclick=()=>$('#reportModal').close();$('#copyReport').onclick=()=>copy($('#report').value);
 $('#backup').onclick=()=>download('Cadangan-JAKK-'+dateKey(new Date())+'.json',JSON.stringify({version:1,data,history},null,2),'application/json');
-$('#restore').onchange=async e=>{let f=e.target.files[0];if(!f)return;try{let o=JSON.parse(await f.text());if(o.version!==1||!validData(o.data)||!validHistory(o.history,o.data))throw Error();if(confirm('Ganti jadwal dan riwayat browser ini dengan cadangan?')){data=o.data;history=o.history;cleanAll();migrate4();persist();if(sync.pin){sync.push=history.map(h=>h.uid);saveSync();syncNow()}render();toast('Cadangan dipulihkan.')}}catch(e){toast('File cadangan tidak valid. Data tidak diubah.')}finally{$('#restore').value=''}};
+$('#restore').onchange=async e=>{let f=e.target.files[0];if(!f)return;try{let o=JSON.parse(await f.text());if(o.version!==1||!validData(o.data)||!validHistory(o.history,o.data))throw Error();if(confirm('Ganti jadwal dan riwayat browser ini dengan cadangan?')){data=o.data;history=o.history;cleanAll();migrate4();migrate5();persist();if(sync.pin){sync.push=history.map(h=>h.uid);saveSync();syncNow()}render();toast('Cadangan dipulihkan.')}}catch(e){toast('File cadangan tidak valid. Data tidak diubah.')}finally{$('#restore').value=''}};
 
 // ===== Sinkron online (Supabase, dikunci PIN) =====
 const SB_URL='https://sazbviacnoxbjxxbiufn.supabase.co',SB_KEY='sb_publishable_N2KxGm0wYy8J7MeQx--Dtg_hfaRmctt',SKEY='jakk-online-v1';
